@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T16:01:54.273Z",
+  "updatedAt": "2026-11-28T16:00:54.541Z",
   "method": "docs/valuation-cover-research-method.md",
   "items": [
     {
@@ -29,31 +29,9 @@
           "finding": "420 foil query no new priced match.",
           "checkedAt": "2026-11-24T16:03:45.888Z"
         }
-      ]
-    },
-    {
-      "copyId": "CGC:4386585004",
-      "title": "The Addiction",
-      "grade": "9.8",
-      "front": "4386585004_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4386585004",
-          "cert": "4386585004",
-          "status": "unresolved",
-          "proposedValue": null,
-          "evidence": [
-            {
-              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/327448/zq-studios-the-addiction-1",
-              "access": "Livebrowser certsearch thenanalyze",
-              "accepted": false,
-              "reason": "ExactNYCCMackVirgin9.8 allgradesempty0sales"
-            }
-          ]
-        }
-      ]
+      ],
+      "latestCheckAt": "2026-11-28T16:01:52.082Z",
+      "latestCheckReport": "docs/valuation-2026-11-28-followup-checks.md"
     },
     {
       "copyId": "CGC:4203411005",
@@ -588,7 +566,9 @@
           "finding": "Search Worlds of Scaries Wilwolf price and Wilwolf BloodRed price did not surface a priced match in returned results. Not exhaustive; spelling/store aliases still to pursue.",
           "status": "comparative-followup-needed"
         }
-      ]
+      ],
+      "latestCheckAt": "2026-11-28T16:01:52.082Z",
+      "latestCheckReport": "docs/valuation-2026-11-28-followup-checks.md"
     },
     {
       "copyId": "TAG:C5407435",
@@ -625,7 +605,9 @@
           "finding": "Official search result verifies LunarGold/25, BloodRed/5 and random edition allocation. Product-tier/random-pull price is not a known LunarGold comparable. Further actual exact or related secondary-market evidence needed.",
           "status": "comparative-followup-needed"
         }
-      ]
+      ],
+      "latestCheckAt": "2026-11-28T16:01:52.081Z",
+      "latestCheckReport": "docs/valuation-2026-11-28-followup-checks.md"
     },
     {
       "copyId": "PSA:114218230",

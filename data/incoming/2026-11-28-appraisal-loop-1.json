@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "edits": [
+    {
+      "copyId": "CGC:4386585004",
+      "revision": "7ad4c11c58950a6907ab49bc5781ce6322222d4c6afb9d65a456f16185e35b8c",
+      "observations": [
+        {
+          "id": "2026-11-28-appraisal-loop-1-CGC-4386585004",
+          "copyId": "CGC:4386585004",
+          "basis": "owner",
+          "value": 75,
+          "currency": "USD",
+          "source": {
+            "name": "Owner-authorized comparative appraisal*",
+            "url": "https://shop.theaddiction.co/products/addiction-nycc-ntd-covers?variant=50182798836004",
+            "asOf": null,
+            "retrievedAt": "2026-11-28T16:00:54.541Z"
+          },
+          "match": {
+            "identity": {
+              "kind": "comic",
+              "title": "The Addiction",
+              "issue": "1",
+              "issueYear": "2023",
+              "publisher": "ZQ Studios",
+              "variant": "NYCC Mack \"Virgin\" Edition",
+              "upc": "",
+              "barcode": "",
+              "supplement": "",
+              "coverCode": "",
+              "volume": "",
+              "printing": "",
+              "edition": "",
+              "language": "",
+              "labelCategory": "Universal",
+              "labelType": "",
+              "signatures": "",
+              "restoration": "",
+              "qualifiers": ""
+            },
+            "grade": "9.8",
+            "grader": "CGC",
+            "condition": null,
+            "status": "exact"
+          },
+          "reviewStatus": "pending",
+          "provisional": true,
+          "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $35-$100, not a statistical interval. Estimated from asking prices; not confirmed sales. Publisher store unsigned Mack NYCC NTD variant 50182798836004 is available at $75 USD in live product JSON. Art visually matches owned NYCC Mack Virgin cover: woman inside watercolor hand on black, chemical formulas, no trade title. Comparable is raw, owned CGC9.8; retain raw ask without grade premium. Low confidence; retailer ask can exceed resale value. Indexed eBay135888207904 $35 CGC9.2 Virgin B is an unverified lower-price lead, not a confirmed exact-edition comp. No verified numeric print run; NTD means no trade dress, not evidence of a production limit. No rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+          "reviewEvidence": {
+            "url": "https://shop.theaddiction.co/products/addiction-nycc-ntd-covers?variant=50182798836004",
+            "reviewedAt": "2026-11-28T16:00:54.541Z",
+            "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+            "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $35-$100, not a statistical interval. Estimated from asking prices; not confirmed sales. Publisher store unsigned Mack NYCC NTD variant 50182798836004 is available at $75 USD in live product JSON. Art visually matches owned NYCC Mack Virgin cover: woman inside watercolor hand on black, chemical formulas, no trade title. Comparable is raw, owned CGC9.8; retain raw ask without grade premium. Low confidence; retailer ask can exceed resale value. Indexed eBay135888207904 $35 CGC9.2 Virgin B is an unverified lower-price lead, not a confirmed exact-edition comp. No verified numeric print run; NTD means no trade dress, not evidence of a production limit. No rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+            "targetMatchOnly": true,
+            "comparableMatch": "inexact; see notes",
+            "range": {
+              "low": 35,
+              "high": 100,
+              "currency": "USD"
+            },
+            "scarcity": "No verified numeric print run; NTD means no trade dress, not evidence of a production limit. No rarity premium.",
+            "comparables": [
+              {
+                "price": 75,
+                "url": "https://shop.theaddiction.co/products/addiction-nycc-ntd-covers?variant=50182798836004",
+                "status": "Publisher current unsigned raw fixed ask, available=true; no sale date or cert. Image https://cdn.shopify.com/s/files/1/0825/8555/1140/files/8.png?v=1697102325"
+              }
+            ],
+            "priorResearch": [
+              {
+                "copyId": "CGC:4386585004",
+                "cert": "4386585004",
+                "status": "unresolved",
+                "proposedValue": null,
+                "evidence": [
+                  {
+                    "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/327448/zq-studios-the-addiction-1",
+                    "access": "Livebrowser certsearch thenanalyze",
+                    "accepted": false,
+                    "reason": "ExactNYCCMackVirgin9.8 allgradesempty0sales"
+                  }
+                ]
+              }
+            ],
+            "refresh": "November28 product JSON and matching unsigned Mack image inspected. Product 8843056546084; variant50182798836004 available=true, price7500 cents. eBay lower-grade listing timed out; native browser fallback failed Access Denied."
+          }
+        }
+      ]
+    }
+  ]
+}
