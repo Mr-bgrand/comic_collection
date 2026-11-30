@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "edits": [
+    {
+      "copyId": "CGC:6042459106",
+      "revision": "944f77702197729fc585eb251dad34e5599027322fd10a6ed957a3b76899e4aa",
+      "observations": [
+        {
+          "id": "2026-11-30-appraisal-loop-1-CGC-6042459106",
+          "copyId": "CGC:6042459106",
+          "basis": "owner",
+          "value": 12,
+          "currency": "USD",
+          "source": {
+            "name": "Owner-authorized comparative appraisal*",
+            "url": "https://www.ebay.com/itm/158377883804",
+            "asOf": null,
+            "retrievedAt": "2026-11-30T16:00:34.317Z"
+          },
+          "match": {
+            "identity": {
+              "kind": "card",
+              "year": "1997",
+              "brand": "Promotional Cards",
+              "series": "",
+              "subject": "Dodrio",
+              "cardNumber": "Unnumbered",
+              "variety": "Foil",
+              "language": "Japanese",
+              "qualifiers": "",
+              "upc": "",
+              "barcode": "",
+              "supplement": "",
+              "coverCode": "",
+              "volume": "",
+              "printing": "",
+              "edition": "",
+              "labelCategory": "",
+              "labelType": "",
+              "signatures": "",
+              "restoration": ""
+            },
+            "grade": "7.5",
+            "grader": "CGC",
+            "condition": null,
+            "status": "exact"
+          },
+          "reviewStatus": "pending",
+          "provisional": true,
+          "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $6-$19, not a statistical interval. Owned front/back and label inspected: unnumbered 1997 Japanese Meiji Dodrio Foil, HP60, blue-purple background, CGC7.5. Catalog number recorded as Unnumbered rather than inventing a number. Indexed eBay158377883804 reports a CGC7 sold October8,2026 for $12 with one bid; direct fetch timed out and native browser failed Access Denied, so transaction evidence remains indexed. Keep the $12 anchor without an unsupported half-grade premium. Fanatics cert6113343014 photo matches artwork but is CGC6 Off-Center Error: live page shows $19 ask and February2,2026 $6 history; both grade and error-label differences preclude an exact comparison. Low-confidence appraisal, not a sale of the owned copy. No verified print run. CGC population is not production or demand evidence. Shipping/tax excluded. Target match describes owned copy only.",
+          "reviewEvidence": {
+            "url": "https://www.ebay.com/itm/158377883804",
+            "reviewedAt": "2026-11-30T16:00:34.317Z",
+            "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+            "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $6-$19, not a statistical interval. Owned front/back and label inspected: unnumbered 1997 Japanese Meiji Dodrio Foil, HP60, blue-purple background, CGC7.5. Catalog number recorded as Unnumbered rather than inventing a number. Indexed eBay158377883804 reports a CGC7 sold October8,2026 for $12 with one bid; direct fetch timed out and native browser failed Access Denied, so transaction evidence remains indexed. Keep the $12 anchor without an unsupported half-grade premium. Fanatics cert6113343014 photo matches artwork but is CGC6 Off-Center Error: live page shows $19 ask and February2,2026 $6 history; both grade and error-label differences preclude an exact comparison. Low-confidence appraisal, not a sale of the owned copy. No verified print run. CGC population is not production or demand evidence. Shipping/tax excluded. Target match describes owned copy only.",
+            "targetMatchOnly": true,
+            "comparableMatch": "inexact; see notes",
+            "range": {
+              "low": 6,
+              "high": 19,
+              "currency": "USD"
+            },
+            "scarcity": "No verified print run. CGC population is not production or demand evidence.",
+            "comparables": [
+              {
+                "price": 12,
+                "date": "2026-10-08",
+                "url": "https://www.ebay.com/itm/158377883804",
+                "status": "Indexed reported completed sale, one bid; CGC7 versus owned7.5; comparable cert unavailable; not live-browser verified"
+              },
+              {
+                "price": 19,
+                "url": "https://www.fanaticscollect.com/buy-now/2615e988-6091-4f19-81c1-b36aa028bfe4/1997-pokemon-japanese-meiji-promo-foil-dodrio-cgc-6-exmt",
+                "status": "Opened asking price, not confirmed sale; CGC6 Off-Center Error cert6113343014; photograph checked"
+              },
+              {
+                "price": 6,
+                "date": "2026-02-02",
+                "url": "https://www.fanaticscollect.com/buy-now/2615e988-6091-4f19-81c1-b36aa028bfe4/1997-pokemon-japanese-meiji-promo-foil-dodrio-cgc-6-exmt",
+                "status": "Platform reported history; same CGC6 error-label comparable; transaction ID unavailable"
+              }
+            ],
+            "priorResearch": [
+              {
+                "copyId": "CGC:6042459106",
+                "ownedIdentity": {
+                  "cert": "6042459106",
+                  "subject": "Dodrio",
+                  "year": "1997",
+                  "brand": "Promotional Cards",
+                  "cardNumber": null,
+                  "variety": "Foil",
+                  "grader": "CGC",
+                  "grade": "7.5"
+                },
+                "priorResearchFile": "data/originals/resume-cards-results.json",
+                "queries": [
+                  "Dodrio Meiji NRMT+"
+                ],
+                "evidence": [],
+                "status": "unresolved-after-new-search",
+                "proposedValue": null,
+                "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+              }
+            ],
+            "refresh": "Owned front/back, Fanatics page and comparable image inspected November30; eBay search-index evidence retrieved November30. Fanatics search snippet $15 was superseded by opened page $19."
+          }
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4526002006",
+      "revision": "13b7663b70fdc7ec13b97bfef5653c6bb85dc2792420c514d2e4f1df0d5ac395",
+      "observations": [
+        {
+          "id": "2026-11-30-appraisal-loop-1-CGC-4526002006",
+          "copyId": "CGC:4526002006",
+          "basis": "owner",
+          "value": 31.5,
+          "currency": "USD",
+          "source": {
+            "name": "Owner-authorized comparative appraisal*",
+            "url": "https://www.ebay.com/itm/820003134875",
+            "asOf": null,
+            "retrievedAt": "2026-11-30T16:00:34.317Z"
+          },
+          "match": {
+            "identity": {
+              "kind": "comic",
+              "title": "Do You Pooh?",
+              "issue": "1",
+              "issueYear": "2024",
+              "publisher": "Counterpoint",
+              "variant": "Brock Poohdy Edition B",
+              "upc": "",
+              "barcode": "",
+              "supplement": "",
+              "coverCode": "",
+              "volume": "",
+              "printing": "",
+              "edition": "",
+              "language": "",
+              "labelCategory": "Universal",
+              "labelType": "",
+              "signatures": "",
+              "restoration": "",
+              "qualifiers": ""
+            },
+            "grade": "9.8",
+            "grader": "CGC",
+            "condition": null,
+            "status": "exact"
+          },
+          "reviewStatus": "pending",
+          "provisional": true,
+          "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$40, not a statistical interval. Owned Brock Poohdy B CGC9.8 virgin front inspected, serial26/30. eBay820003134875 opened November30: $31.50 Buy It Now, unsigned raw trade cover25/50. Photo visually matches Pooh in white number13 football jersey, raised passing arm and bent leg, stadium background; title logo is present on comparable and absent on owned virgin. Use raw trade ask unchanged as conservative working anchor with no grade/virgin/rarity premium. Estimated from asking prices; not confirmed sales. Range acknowledges different edition, raw seller condition opinion and uncertain resale demand. PriceCharting indexed April16,2026 $14.99 virgin17/50 row is only weak context: transaction ID/photo unavailable and /50 differs from owned /30. Rabbit SS9.6 foil $99.99 is sold-out retail and excluded. Owned cover visibly numbered26/30 Full rationale and mismatches in reviewEvidence.",
+          "reviewEvidence": {
+            "url": "https://www.ebay.com/itm/820003134875",
+            "reviewedAt": "2026-11-30T16:00:34.317Z",
+            "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+            "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$40, not a statistical interval. Owned Brock Poohdy B CGC9.8 virgin front inspected, serial26/30. eBay820003134875 opened November30: $31.50 Buy It Now, unsigned raw trade cover25/50. Photo visually matches Pooh in white number13 football jersey, raised passing arm and bent leg, stadium background; title logo is present on comparable and absent on owned virgin. Use raw trade ask unchanged as conservative working anchor with no grade/virgin/rarity premium. Estimated from asking prices; not confirmed sales. Range acknowledges different edition, raw seller condition opinion and uncertain resale demand. PriceCharting indexed April16,2026 $14.99 virgin17/50 row is only weak context: transaction ID/photo unavailable and /50 differs from owned /30. Rabbit SS9.6 foil $99.99 is sold-out retail and excluded. Owned cover visibly numbered26/30. This supports stated edition limitation, not independently audited production or a premium; comparable trade25/50 photographed. Shipping/tax excluded. Target match describes owned copy only.",
+            "targetMatchOnly": true,
+            "comparableMatch": "inexact; see notes",
+            "range": {
+              "low": 15,
+              "high": 40,
+              "currency": "USD"
+            },
+            "scarcity": "Owned cover visibly numbered26/30. This supports stated edition limitation, not independently audited production or a premium; comparable trade25/50 photographed.",
+            "comparables": [
+              {
+                "price": 31.5,
+                "url": "https://www.ebay.com/itm/820003134875",
+                "status": "Opened fixed asking price; raw unsigned trade25/50 versus owned virgin26/30 CGC9.8; same art visually checked; shipping free, tax excluded"
+              },
+              {
+                "price": 14.99,
+                "date": "2026-04-16",
+                "url": "https://www.pricecharting.com/ru/game/comic-books-do-you-pooh/do-you-pooh-variant-1-2017",
+                "status": "Secondary indexed reported raw virgin17/50 sale; no transaction ID or photo verified; context only, mixed-variant guide aggregate excluded"
+              }
+            ],
+            "priorResearch": [
+              {
+                "copyId": "CGC:4526002006",
+                "cert": "4526002006",
+                "status": "unresolved",
+                "proposedValue": null,
+                "evidence": [
+                  {
+                    "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/362080/counterpoint-do-you-pooh-1",
+                    "access": "Livebrowser certsearch thenanalyze",
+                    "accepted": false,
+                    "reason": "BrockPoohdyB9.8zeroallsales;Rabbitretaileralias"
+                  }
+                ]
+              }
+            ],
+            "refresh": "Owned front and eBay820003134875 listing photo inspected November30,2026. Item page shows current fixed ask and November26 revision. No checkout or availability guarantee."
+          }
+        }
+      ]
+    }
+  ]
+}

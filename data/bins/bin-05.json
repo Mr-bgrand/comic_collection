@@ -68,6 +68,102 @@
         "url": null,
         "status": "not-listed",
         "fetchedAt": "2026-08-20T15:13:17.742Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-11-30-appraisal-loop-1-CGC-4526002006",
+            "copyId": "CGC:4526002006",
+            "basis": "owner",
+            "value": 31.5,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/itm/820003134875",
+              "asOf": null,
+              "retrievedAt": "2026-11-30T16:00:34.317Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Do You Pooh?",
+                "issue": "1",
+                "issueYear": "2024",
+                "publisher": "Counterpoint",
+                "variant": "Brock Poohdy Edition B",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$40, not a statistical interval. Owned Brock Poohdy B CGC9.8 virgin front inspected, serial26/30. eBay820003134875 opened November30: $31.50 Buy It Now, unsigned raw trade cover25/50. Photo visually matches Pooh in white number13 football jersey, raised passing arm and bent leg, stadium background; title logo is present on comparable and absent on owned virgin. Use raw trade ask unchanged as conservative working anchor with no grade/virgin/rarity premium. Estimated from asking prices; not confirmed sales. Range acknowledges different edition, raw seller condition opinion and uncertain resale demand. PriceCharting indexed April16,2026 $14.99 virgin17/50 row is only weak context: transaction ID/photo unavailable and /50 differs from owned /30. Rabbit SS9.6 foil $99.99 is sold-out retail and excluded. Owned cover visibly numbered26/30 Full rationale and mismatches in reviewEvidence.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/itm/820003134875",
+              "reviewedAt": "2026-11-30T16:00:34.317Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$40, not a statistical interval. Owned Brock Poohdy B CGC9.8 virgin front inspected, serial26/30. eBay820003134875 opened November30: $31.50 Buy It Now, unsigned raw trade cover25/50. Photo visually matches Pooh in white number13 football jersey, raised passing arm and bent leg, stadium background; title logo is present on comparable and absent on owned virgin. Use raw trade ask unchanged as conservative working anchor with no grade/virgin/rarity premium. Estimated from asking prices; not confirmed sales. Range acknowledges different edition, raw seller condition opinion and uncertain resale demand. PriceCharting indexed April16,2026 $14.99 virgin17/50 row is only weak context: transaction ID/photo unavailable and /50 differs from owned /30. Rabbit SS9.6 foil $99.99 is sold-out retail and excluded. Owned cover visibly numbered26/30. This supports stated edition limitation, not independently audited production or a premium; comparable trade25/50 photographed. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 15,
+                "high": 40,
+                "currency": "USD"
+              },
+              "scarcity": "Owned cover visibly numbered26/30. This supports stated edition limitation, not independently audited production or a premium; comparable trade25/50 photographed.",
+              "comparables": [
+                {
+                  "price": 31.5,
+                  "url": "https://www.ebay.com/itm/820003134875",
+                  "status": "Opened fixed asking price; raw unsigned trade25/50 versus owned virgin26/30 CGC9.8; same art visually checked; shipping free, tax excluded"
+                },
+                {
+                  "price": 14.99,
+                  "date": "2026-04-16",
+                  "url": "https://www.pricecharting.com/ru/game/comic-books-do-you-pooh/do-you-pooh-variant-1-2017",
+                  "status": "Secondary indexed reported raw virgin17/50 sale; no transaction ID or photo verified; context only, mixed-variant guide aggregate excluded"
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4526002006",
+                  "cert": "4526002006",
+                  "status": "unresolved",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/362080/counterpoint-do-you-pooh-1",
+                      "access": "Livebrowser certsearch thenanalyze",
+                      "accepted": false,
+                      "reason": "BrockPoohdyB9.8zeroallsales;Rabbitretaileralias"
+                    }
+                  ]
+                }
+              ],
+              "refresh": "Owned front and eBay820003134875 listing photo inspected November30,2026. Item page shows current fixed ask and November26 revision. No checkout or availability guarantee."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-11-30-appraisal-loop-1-CGC-4526002006",
+          "locked": true,
+          "selectedAt": "2026-11-30T16:00:35.651Z"
+        }
       }
     },
     {

@@ -10664,7 +10664,7 @@
       "brand": "Promotional Cards",
       "category": "Pokémon Meiji",
       "language": "Japanese",
-      "cardNumber": null,
+      "cardNumber": "Unnumbered",
       "variety": "Foil",
       "grade": "7.5",
       "gradeDescription": null,
@@ -10737,9 +10737,114 @@
               },
               "scarcity": "Print run unknown; no scarcity premium."
             }
+          },
+          {
+            "id": "2026-11-30-appraisal-loop-1-CGC-6042459106",
+            "copyId": "CGC:6042459106",
+            "basis": "owner",
+            "value": 12,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/itm/158377883804",
+              "asOf": null,
+              "retrievedAt": "2026-11-30T16:00:34.317Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "card",
+                "year": "1997",
+                "brand": "Promotional Cards",
+                "series": "",
+                "subject": "Dodrio",
+                "cardNumber": "Unnumbered",
+                "variety": "Foil",
+                "language": "Japanese",
+                "qualifiers": "",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "labelCategory": "",
+                "labelType": "",
+                "signatures": "",
+                "restoration": ""
+              },
+              "grade": "7.5",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $6-$19, not a statistical interval. Owned front/back and label inspected: unnumbered 1997 Japanese Meiji Dodrio Foil, HP60, blue-purple background, CGC7.5. Catalog number recorded as Unnumbered rather than inventing a number. Indexed eBay158377883804 reports a CGC7 sold October8,2026 for $12 with one bid; direct fetch timed out and native browser failed Access Denied, so transaction evidence remains indexed. Keep the $12 anchor without an unsupported half-grade premium. Fanatics cert6113343014 photo matches artwork but is CGC6 Off-Center Error: live page shows $19 ask and February2,2026 $6 history; both grade and error-label differences preclude an exact comparison. Low-confidence appraisal, not a sale of the owned copy. No verified print run. CGC population is not production or demand evidence. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/itm/158377883804",
+              "reviewedAt": "2026-11-30T16:00:34.317Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $6-$19, not a statistical interval. Owned front/back and label inspected: unnumbered 1997 Japanese Meiji Dodrio Foil, HP60, blue-purple background, CGC7.5. Catalog number recorded as Unnumbered rather than inventing a number. Indexed eBay158377883804 reports a CGC7 sold October8,2026 for $12 with one bid; direct fetch timed out and native browser failed Access Denied, so transaction evidence remains indexed. Keep the $12 anchor without an unsupported half-grade premium. Fanatics cert6113343014 photo matches artwork but is CGC6 Off-Center Error: live page shows $19 ask and February2,2026 $6 history; both grade and error-label differences preclude an exact comparison. Low-confidence appraisal, not a sale of the owned copy. No verified print run. CGC population is not production or demand evidence. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 6,
+                "high": 19,
+                "currency": "USD"
+              },
+              "scarcity": "No verified print run. CGC population is not production or demand evidence.",
+              "comparables": [
+                {
+                  "price": 12,
+                  "date": "2026-10-08",
+                  "url": "https://www.ebay.com/itm/158377883804",
+                  "status": "Indexed reported completed sale, one bid; CGC7 versus owned7.5; comparable cert unavailable; not live-browser verified"
+                },
+                {
+                  "price": 19,
+                  "url": "https://www.fanaticscollect.com/buy-now/2615e988-6091-4f19-81c1-b36aa028bfe4/1997-pokemon-japanese-meiji-promo-foil-dodrio-cgc-6-exmt",
+                  "status": "Opened asking price, not confirmed sale; CGC6 Off-Center Error cert6113343014; photograph checked"
+                },
+                {
+                  "price": 6,
+                  "date": "2026-02-02",
+                  "url": "https://www.fanaticscollect.com/buy-now/2615e988-6091-4f19-81c1-b36aa028bfe4/1997-pokemon-japanese-meiji-promo-foil-dodrio-cgc-6-exmt",
+                  "status": "Platform reported history; same CGC6 error-label comparable; transaction ID unavailable"
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:6042459106",
+                  "ownedIdentity": {
+                    "cert": "6042459106",
+                    "subject": "Dodrio",
+                    "year": "1997",
+                    "brand": "Promotional Cards",
+                    "cardNumber": null,
+                    "variety": "Foil",
+                    "grader": "CGC",
+                    "grade": "7.5"
+                  },
+                  "priorResearchFile": "data/originals/resume-cards-results.json",
+                  "queries": [
+                    "Dodrio Meiji NRMT+"
+                  ],
+                  "evidence": [],
+                  "status": "unresolved-after-new-search",
+                  "proposedValue": null,
+                  "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+                }
+              ],
+              "refresh": "Owned front/back, Fanatics page and comparable image inspected November30; eBay search-index evidence retrieved November30. Fanatics search snippet $15 was superseded by opened page $19."
+            }
           }
         ],
-        "selection": null
+        "selection": {
+          "observationId": "2026-11-30-appraisal-loop-1-CGC-6042459106",
+          "locked": true,
+          "selectedAt": "2026-11-30T16:00:35.142Z"
+        }
       },
       "cgc": {
         "gradeText": "7.5",
@@ -10807,6 +10912,12 @@
           "originalFile": "data/originals/CGC_6042459106_BACK.jpg",
           "originalSha256": "db0b722f34c69bd9dc7f79fff4524eed38d889fd604578f186fe6a1cfa8cc863"
         }
+      },
+      "identityReview": {
+        "reviewedAt": "2026-11-30T16:00:06.127Z",
+        "basis": "Owned front and back scans inspected November 30, 2026: no printed card number on either side or slab label. Unnumbered is a descriptive catalog designation, not a fabricated numeric identifier.",
+        "front": "CGC_6042459106_FRONT.jpg",
+        "back": "CGC_6042459106_BACK.jpg"
       }
     },
     {
