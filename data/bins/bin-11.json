@@ -1725,6 +1725,93 @@
         "url": "https://gocollect.com/app/comic/transformers-back-to-future-4-cover-b-phil-murphy",
         "status": "no-sales",
         "fetchedAt": "2026-08-27T05:52:42.663Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-11-30-appraisal-loop-2-CGC-4273634010",
+            "copyId": "CGC:4273634010",
+            "basis": "owner",
+            "value": 7,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/itm/267786854777",
+              "asOf": null,
+              "retrievedAt": "2026-11-30T16:03:52.136Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Transformers/Back to the Future",
+                "issue": "4",
+                "issueYear": "2021",
+                "publisher": "IDW Publishing",
+                "variant": "Variant Cover",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "8.5",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $5-$15, not a statistical interval. Owned Chris Panda Cover B CGC8.5 scan and eBay raw comparable front visually match the white Gigawatt/DeLorean blueprint on blue grid. Listing267786854777 explicitly sold November14,2026 at4:31PM and displays $6.99; PriceCharting dates it November15, likely timezone indexing. Best Offer language remains, so actual accepted consideration is not independently proven. Seller calls raw copy NM; owned numerical8.5 differs. Rounded $7 working appraisal uses the displayed raw anchor without grading premium; it is not an exact-grade sale. $7 shipping excluded. Mixed-cover PriceCharting aggregate and synthetic grade values excluded. No verified limited print run or rarity premium. Cover B is confirmed by both front photographs. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/itm/267786854777",
+              "reviewedAt": "2026-11-30T16:03:52.136Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $5-$15, not a statistical interval. Owned Chris Panda Cover B CGC8.5 scan and eBay raw comparable front visually match the white Gigawatt/DeLorean blueprint on blue grid. Listing267786854777 explicitly sold November14,2026 at4:31PM and displays $6.99; PriceCharting dates it November15, likely timezone indexing. Best Offer language remains, so actual accepted consideration is not independently proven. Seller calls raw copy NM; owned numerical8.5 differs. Rounded $7 working appraisal uses the displayed raw anchor without grading premium; it is not an exact-grade sale. $7 shipping excluded. Mixed-cover PriceCharting aggregate and synthetic grade values excluded. No verified limited print run or rarity premium. Cover B is confirmed by both front photographs. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 5,
+                "high": 15,
+                "currency": "USD"
+              },
+              "scarcity": "No verified limited print run or rarity premium. Cover B is confirmed by both front photographs.",
+              "comparables": [
+                {
+                  "date": "2026-11-14",
+                  "price": 6.99,
+                  "url": "https://www.ebay.com/itm/267786854777",
+                  "status": "Original page marked sold; displayed price may not disclose accepted Best Offer; raw seller-described NM versus ownedCGC8.5; no comparable cert"
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4273634010",
+                  "cert": "4273634010",
+                  "status": "no-exact-grade-row",
+                  "checkedAt": "2026-11-15",
+                  "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/247135/idw-publishing-transformers-back-to-the-future-4",
+                  "value": null,
+                  "finding": "Live browser certificate search -> analyze verified Chris Panda Variant Cover Universal 8.5. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+                  "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+                }
+              ],
+              "refresh": "Owned scan and original eBay page plus listing photograph checked November30,2026."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-11-30-appraisal-loop-2-CGC-4273634010",
+          "locked": true,
+          "selectedAt": "2026-11-30T16:03:52.784Z"
+        }
       }
     },
     {

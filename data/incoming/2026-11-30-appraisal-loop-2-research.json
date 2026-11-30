@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-11-30T16:03:52.136Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4273634010",
+      "value": 7,
+      "range": [
+        5,
+        15
+      ],
+      "url": "https://www.ebay.com/itm/267786854777",
+      "reason": "Owned Chris Panda Cover B CGC8.5 scan and eBay raw comparable front visually match the white Gigawatt/DeLorean blueprint on blue grid. Listing267786854777 explicitly sold November14,2026 at4:31PM and displays $6.99; PriceCharting dates it November15, likely timezone indexing. Best Offer language remains, so actual accepted consideration is not independently proven. Seller calls raw copy NM; owned numerical8.5 differs. Rounded $7 working appraisal uses the displayed raw anchor without grading premium; it is not an exact-grade sale. $7 shipping excluded. Mixed-cover PriceCharting aggregate and synthetic grade values excluded.",
+      "scarcity": "No verified limited print run or rarity premium. Cover B is confirmed by both front photographs.",
+      "refresh": "Owned scan and original eBay page plus listing photograph checked November30,2026.",
+      "comparables": [
+        {
+          "date": "2026-11-14",
+          "price": 6.99,
+          "url": "https://www.ebay.com/itm/267786854777",
+          "status": "Original page marked sold; displayed price may not disclose accepted Best Offer; raw seller-described NM versus ownedCGC8.5; no comparable cert"
+        }
+      ],
+      "title": "Transformers/Back to the Future #4 Variant Cover CGC 8.5",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4273634010",
+          "cert": "4273634010",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/247135/idw-publishing-transformers-back-to-the-future-4",
+          "value": null,
+          "finding": "Live browser certificate search -> analyze verified Chris Panda Variant Cover Universal 8.5. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        }
+      ]
+    }
+  ]
+}
