@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:51:20.997Z",
+  "updatedAt": "2026-12-01T16:01:48.148Z",
   "entries": [
     {
       "copyIds": [
@@ -618,6 +618,35 @@
       "sourceUrl": "https://www.ebay.com/itm/860016069403",
       "verifiedBy": "Owned front PSA8 AUTO10 serial43/50 and comparator composition November30",
       "gradeCaution": "Raw comparison; Gold is seller search alias, not a verified slab parallel designation"
+    },
+    {
+      "copyIds": [
+        "CGC:4471692001"
+      ],
+      "catalogVariant": "Waite Foil Edition B",
+      "searchAliases": [
+        "Mike Tyson Matthew Waite Punch-Out Round 2 foil",
+        "Tyson Jake Paul statistics screen foil"
+      ],
+      "visualFeatures": "Pixel-art Tyson and Jake Paul statistics screen; owned serial5/60",
+      "sellerStatedPrintRun": 60,
+      "sourceUrl": "https://bigtimecollectibles.com/products/fanexpo-dallas-surprise-drop-mike-tyson-1-matthew-waite-punch-out-round-2-options",
+      "verifiedBy": "Owned scan and retailer Punchoutv3finalLOW.jpg compared December1,2026",
+      "gradeCaution": "Raw sold-out historical retail49.99; ownedCGC9.8. Different gameplay cover excluded."
+    },
+    {
+      "copyIds": [
+        "CGC:4273634005"
+      ],
+      "catalogVariant": "Parsons Variant Cover",
+      "searchAliases": [
+        "Darkwing Duck Casey Parsons trade dress motorcycle portrait"
+      ],
+      "visualFeatures": "Portrait and motorcycle; owned trade has title and credits, comparable virgin does not",
+      "sourceUrl": "https://geekedoutcomics.com/products/darkwing-duck-1-casey-parsons-cgc-9-8-exclusive-cover-dynamite-2023",
+      "comparableCert": "4220372010",
+      "verifiedBy": "Owned scan and retailer slab photo compared December1,2026",
+      "gradeCaution": "BothCGC9.8 but trade versus virgin mismatch. Sold-out45USD tax-inclusive retail, not sale/currentask."
     }
   ]
 }
