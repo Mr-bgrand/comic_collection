@@ -1,0 +1,82 @@
+{
+  "reviewedAt": "2026-12-01T05:47:37.726Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4350046017",
+      "value": 35,
+      "range": [
+        20,
+        70
+      ],
+      "url": "https://www.ebay.com/itm/225842310111",
+      "reason": "Owned Universal CGC9.9 slab identifies Comic Mint Edition, Matt Wilson virgin. Listing photograph visually matches the black/white woman, red chest markings and green binary halo. Retrieved listing offers raw unsigned SDCC variant at $34.99 Buy It Now; $4.99 shipping excluded. Estimate rounded to $35 from asking prices; not confirmed sales. Raw condition is seller claimed NM+, not an equivalent graded comparable. No 9.9 premium applied; range is judgment and could understate a high-grade premium. Comparable cert absent because raw. Listing updated July31,2026; retrieved November30. Availability is observed through web retrieval, not checkout verification.",
+      "scarcity": "SDCCBlog July12,2023 announcement identifies Matt Wilson first printing LE500 and original $20 raw retail. Advertised run, not audited production. Separate LE30 foil art print is excluded. No automatic rarity premium.",
+      "refresh": "Listing text and photograph inspected November30,2026; SDCCBlog announcement checked. No claim of exact-grade sale.",
+      "comparables": [
+        {
+          "price": 34.99,
+          "url": "https://www.ebay.com/itm/225842310111",
+          "status": "Raw fixed-price asking listing; photo matched; not a sale; listing ID225842310111"
+        },
+        {
+          "price": 20,
+          "date": "2023-07-12",
+          "url": "https://sdccblog.com/2023/07/krs-comics-the-comic-mint-san-diego-comic-con-2023-exclusives-signings/",
+          "status": "Historical convention retail announcement; first-print comic LE500; not the separate art print"
+        }
+      ],
+      "title": "w0rldtr33 #1 Comic Mint Edition CGC 9.9",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4350046017",
+          "cert": "4350046017",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/314297/image-comics-w0rldtr33-1",
+          "value": null,
+          "finding": "Live browser certificate search -> analyze verified Comic Mint Wilson Universal 9.9. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4357017004",
+      "value": 35,
+      "range": [
+        20,
+        60
+      ],
+      "url": "https://trinity-comics.com/products/something-is-killing-the-children-33-foil-nycc-exclusive-by-zoe-lacchei",
+      "reason": "Owned Universal CGC9.6 Trinity Comics Convention Edition has Zoe Lacchei orange foil virgin cover. Actual eBay257550724449 photograph visually matches masked Erica and knives. Page marks sold August30,2026 10:34AM, displays $59.99 with Best Offer wording; actual accepted consideration not independently confirmed. Comparable is raw, with seller condition Like New, no cert. Trinity's sold-out unsigned raw product displays $34.99 and text $35. Use conservative $35 historical retail anchor below the unconfirmed sold display, without grade premium. Sold-out stock is not a completed transaction or available ask. Comparative appraisal only; not an exact-grade sale.",
+      "scarcity": "Trinity description says444 copies worldwide but another bullet says400. Preserve contradiction; advertised limited edition, no audited count and no scarcity premium. Signed and remarked options excluded.",
+      "refresh": "Trinity product and original eBay page rechecked November30,2026; owned and comparable photos visually inspected.",
+      "comparables": [
+        {
+          "price": 34.99,
+          "url": "https://trinity-comics.com/products/something-is-killing-the-children-33-foil-nycc-exclusive-by-zoe-lacchei",
+          "status": "Sold-out raw unsigned retail display, historical reference only"
+        },
+        {
+          "price": 59.99,
+          "date": "2026-08-30",
+          "url": "https://www.ebay.com/itm/257550724449",
+          "status": "Sold listing display; Best Offer means accepted amount unconfirmed; photo-matched raw foil; item257550724449"
+        }
+      ],
+      "title": "Something is Killing the Children #33 Trinity Comics Convention Edition CGC 9.6",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4357017004",
+          "cert": "4357017004",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/327984/boom-studios-something-is-killing-the-children-33",
+          "value": null,
+          "finding": "Live browser certificate search -> analyze verified Trinity Convention Universal 9.6. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        }
+      ]
+    }
+  ]
+}

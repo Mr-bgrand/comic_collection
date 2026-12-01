@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:06:27.261Z",
+  "updatedAt": "2026-12-01T05:47:37.726Z",
   "method": "docs/valuation-cover-research-method.md",
   "items": [
     {
@@ -196,46 +196,6 @@
               "reason": "DunkB9.6zeroallsales;SMZretaileralias"
             }
           ]
-        }
-      ]
-    },
-    {
-      "copyId": "CGC:4357017004",
-      "title": "Something is Killing the Children",
-      "grade": "9.6",
-      "front": "4357017004_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4357017004",
-          "cert": "4357017004",
-          "status": "no-exact-grade-row",
-          "checkedAt": "2026-11-15",
-          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/327984/boom-studios-something-is-killing-the-children-33",
-          "value": null,
-          "finding": "Live browser certificate search -> analyze verified Trinity Convention Universal 9.6. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
-          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
-        }
-      ]
-    },
-    {
-      "copyId": "CGC:4350046017",
-      "title": "w0rldtr33",
-      "grade": "9.9",
-      "front": "4350046017_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4350046017",
-          "cert": "4350046017",
-          "status": "no-exact-grade-row",
-          "checkedAt": "2026-11-15",
-          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/314297/image-comics-w0rldtr33-1",
-          "value": null,
-          "finding": "Live browser certificate search -> analyze verified Comic Mint Wilson Universal 9.9. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
-          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
         }
       ]
     },
