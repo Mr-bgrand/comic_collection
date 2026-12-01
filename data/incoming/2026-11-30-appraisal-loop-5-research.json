@@ -1,0 +1,61 @@
+{
+  "reviewedAt": "2026-12-01T05:50:23.924Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "PSA:173415132",
+      "value": 600,
+      "range": [
+        300,
+        1050
+      ],
+      "url": "https://hobbycardindex.com/cards/18580291",
+      "reason": "Owned scan directly shows CHR-JM, serial43/50, PSA8 and AUTO10. Search by /50 reveals a specific HobbyCardIndex row reporting raw Chromographs36/50 for $600 on September26,2026. This row is inside a wrongly mixed RA-JM Gold Rookie Autograph bucket: only that explicitly Chromographs row is used, not the aggregate or other RA-JM sales. Original transaction ID, original photo and accepted amount are unavailable; title-based secondary evidence is uncertain. Use $600 as low-confidence raw-based comparative appraisal without grade or autograph premium; PSA8 condition can differ materially from raw seller claims. Range300-1050 is judgment, not measured interval. Listing860016069403 photo matches composition but ended at $1200 with zero bids and relisting; explicitly not a sale and not the numeric anchor. Indexed318668867374 displays sold1050 but original fetch404, date contradictory August7/8; context only, not independently verified. No exact PSA8/AUTO10 sale found.",
+      "scarcity": "Owned serial43/50 is visible physical evidence of stated /50 issue. Slab omits a parallel name; do not relabel as Gold solely from seller titles. No rarity premium assumed.",
+      "refresh": "Owned scan, HobbyCardIndex row, eBay860016069403 page/photo checked November30. Original318668867374 web fetch unavailable; browser fallback unavailable in current Windows session (GetCursorPos access denied), so original sale remains unverified.",
+      "comparables": [
+        {
+          "price": 600,
+          "date": "2026-09-26",
+          "url": "https://hobbycardindex.com/cards/18580291",
+          "status": "Secondary individual raw Chromographs36/50 report only; original transaction ID/photo unavailable; exclude mixed RA-JM aggregate"
+        },
+        {
+          "price": 1200,
+          "date": "2026-10-13",
+          "url": "https://www.ebay.com/itm/860016069403",
+          "status": "Ended zero bids/relisted, not sold; raw photo matched; excluded from numeric anchor"
+        },
+        {
+          "price": 1050,
+          "url": "https://www.ebay.nl/itm/318668867374",
+          "status": "Search-index sold display only; August7/8 date conflict; original404; not independently verified"
+        }
+      ],
+      "title": "JACOB MISIOROWSKI PSA 8",
+      "priorResearch": [
+        {
+          "copyId": "PSA:173415132",
+          "ownedIdentity": {
+            "cert": "173415132",
+            "subject": "JACOB MISIOROWSKI",
+            "year": "2026",
+            "brand": "TOPPS CHROME CHROMOGRAPHS",
+            "cardNumber": "CHR-JM",
+            "variety": null,
+            "grader": "PSA",
+            "grade": "8"
+          },
+          "priorResearchFile": "data/originals/resume-cards-results.json",
+          "queries": [
+            "Jacob Misiorowski Chromographs 8 10"
+          ],
+          "evidence": [],
+          "status": "unresolved-after-new-search",
+          "proposedValue": null,
+          "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+        }
+      ]
+    }
+  ]
+}
