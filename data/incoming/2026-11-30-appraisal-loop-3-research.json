@@ -1,0 +1,87 @@
+{
+  "reviewedAt": "2026-11-30T16:06:27.261Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4350046008",
+      "value": 25,
+      "range": [
+        15,
+        65
+      ],
+      "url": "https://www.boom-studios.com/archives/sdcc-2023-convention-exclusives/",
+      "reason": "Owned front/slab identifies Andrew K. Currey sketch portrait, red foil logo, Boom Foil Edition A, CGC9.6. Publisher SDCC2023 announcement prices the raw Red Spot Foil Currey edition at $25. This is a stale original retail anchor, not a current offer or completed sale. PriceCharting Curry Sketch bucket separately reports a raw Red Spot Foil sale July30,2023 for $25.73, eBay175831853416; original page and photo unavailable. Use $25 without grade premium. Secondary August27,2025 Foil Edition A9.8 reported $63.99 provides only broad range context; grader/cert not independently checked. Exclude gold/gilded, silver, other artists and mixed-bucket aggregate. Low confidence due stale raw evidence and grade mismatch.",
+      "scarcity": "No verified red-foil production count. Gilded ten-per-day limits do not apply to red spot foil.",
+      "refresh": "Owned front and publisher archive opened November30. PriceCharting individual rows checked; eBay175831853416 unavailable; native browser failed Access Denied. Whatnot candidate page inaccessible and not used as price evidence.",
+      "comparables": [
+        {
+          "price": 25,
+          "date": "2023-07-19",
+          "url": "https://www.boom-studios.com/archives/sdcc-2023-convention-exclusives/",
+          "status": "Publisher advertised raw price for July19-23,2023 convention; not confirmed sale or current availability"
+        },
+        {
+          "price": 25.73,
+          "date": "2023-07-30",
+          "url": "https://www.ebay.com/itm/175831853416",
+          "status": "PriceCharting secondary reported raw Red Spot Foil sale; original/photo unavailable"
+        },
+        {
+          "price": 63.99,
+          "date": "2025-08-27",
+          "url": "https://www.pricecharting.com/game/comic-books-something-is-killing-the-children-pen-%26-ink/something-is-killing-the-children-pen-and-ink-curry-sketch-1-2023",
+          "status": "Secondary Foil Edition A9.8 reported sale; range context only; cert and original transaction not verified"
+        }
+      ],
+      "title": "Something is Killing the Children: Pen & Ink #1 Boom! Studios Foil Edition A CGC 9.6",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4350046008",
+          "cert": "4350046008",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/318337/boom-studios-something-is-killing-the-children-pen-ink-1",
+          "value": null,
+          "finding": "Browser certificate search -> analyze verified Boom Foil A Universal 9.6. Exact grade has zero reported sales and no estimate. Adjacent grades excluded."
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4350046005",
+      "value": 50,
+      "range": [
+        25,
+        100
+      ],
+      "url": "https://www.pricecharting.com/game/comic-books-invincible/invincible-sdcc-eve-9-2023",
+      "reason": "Owned scan confirms 2023 Invincible9 Convention Foil, Ryan Ottley Atom Eve virgin color foil, UniversalCGC9.4. Individual PriceCharting row reports raw SDCC Convention Foil NM sold August11,2026 for $50 against $60 original ask, eBay327302007366. Original listing/photo unavailable; edition assignment relies on report title and remains uncertain. Conservatively retain $50 raw anchor without grade premium rather than use mixed-page guide. Listing366046720617 photo shows same virgin color composition but signed CBCS9.8; its $289.99 ask is excluded from numeric appraisal because of signature, grader, grade and stale cached availability. Working range is judgment, not a measured confidence interval. Low-confidence comparative appraisal, not an exact sale.",
+      "scarcity": "No verified print run. No rarity or signature premium. Sketch, trade dress and original2003/2004 issue are different editions and excluded from valuation aggregation.",
+      "refresh": "Owned front and CBCS listing photo visually inspected November30; raw sale is secondary report only. Native browser unavailable Access Denied after web retrieval failure.",
+      "comparables": [
+        {
+          "price": 50,
+          "date": "2026-08-11",
+          "url": "https://www.ebay.com/itm/327302007366",
+          "status": "Secondary PriceCharting reported raw Convention Foil NM sale; $60 original ask; original photo unavailable; no cert"
+        },
+        {
+          "price": 289.99,
+          "url": "https://www.ebay.com/itm/366046720617",
+          "status": "Excluded from numeric anchor: signed CBCS9.8 ask; art visually matches; cert illegible in available thumbnail; cached availability uncertain"
+        }
+      ],
+      "title": "Invincible #9 Convention Foil Edition CGC 9.4",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4350046005",
+          "cert": "4350046005",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/319773/image-skybound-invincible-9",
+          "value": null,
+          "finding": "Browser certificate search -> analyze verified Convention Foil Universal 9.4. Exact grade has zero reported sales and no estimate. Adjacent grades excluded."
+        }
+      ]
+    }
+  ]
+}
