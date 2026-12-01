@@ -926,6 +926,101 @@
         "url": null,
         "status": "not-listed",
         "fetchedAt": "2026-08-20T15:12:31.200Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-01-appraisal-loop-1-CGC-4471692001",
+            "copyId": "CGC:4471692001",
+            "basis": "owner",
+            "value": 50,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://bigtimecollectibles.com/products/fanexpo-dallas-surprise-drop-mike-tyson-1-matthew-waite-punch-out-round-2-options",
+              "asOf": null,
+              "retrievedAt": "2026-12-01T15:58:02.731Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Fame: Mike Tyson",
+                "issue": "nn",
+                "issueYear": "1900",
+                "publisher": "TidalWave Comics",
+                "variant": "Waite Foil Edition B",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $30-$100, not a statistical interval. Owned CGC9.8 Waite FoilB shows Tyson/Jake Paul pixel-art statistics screen and serial5/60. Retailer product artwork Punchoutv3finalLOW.jpg visually matches the composition. Its description explicitly prices the Round2 foil /60 at $49.99, with ordinary paper29.99 excluded. Product sold out: historical raw retail anchor, not current asking price or completed sale. Rounded $50 comparative appraisal with no grade premium. Retailer artwork has no slab/cert; raw versus CGC9.8 mismatch is explicit. Retrieved December1,2026; original product shipping ETA June7,2024, so evidence is stale. Owned5/60 and retailer's stated foil run60 agree; production count not independently audited. No scarcity premium. eBay318230139722 raw123.04 is different gameplay art, not statistics screen; excluded as exact comparable.  Full rationale and mismatches in reviewEvidence.",
+            "reviewEvidence": {
+              "url": "https://bigtimecollectibles.com/products/fanexpo-dallas-surprise-drop-mike-tyson-1-matthew-waite-punch-out-round-2-options",
+              "reviewedAt": "2026-12-01T15:58:02.731Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $30-$100, not a statistical interval. Owned CGC9.8 Waite FoilB shows Tyson/Jake Paul pixel-art statistics screen and serial5/60. Retailer product artwork Punchoutv3finalLOW.jpg visually matches the composition. Its description explicitly prices the Round2 foil /60 at $49.99, with ordinary paper29.99 excluded. Product sold out: historical raw retail anchor, not current asking price or completed sale. Rounded $50 comparative appraisal with no grade premium. Retailer artwork has no slab/cert; raw versus CGC9.8 mismatch is explicit. Retrieved December1,2026; original product shipping ETA June7,2024, so evidence is stale. Owned5/60 and retailer's stated foil run60 agree; production count not independently audited. No scarcity premium. eBay318230139722 raw123.04 is different gameplay art, not statistics screen; excluded as exact comparable. Pacquiao, trade and sets excluded. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 30,
+                "high": 100,
+                "currency": "USD"
+              },
+              "scarcity": "Owned5/60 and retailer's stated foil run60 agree; production count not independently audited. No scarcity premium. eBay318230139722 raw123.04 is different gameplay art, not statistics screen; excluded as exact comparable. Pacquiao, trade and sets excluded.",
+              "comparables": [
+                {
+                  "price": 49.99,
+                  "url": "https://bigtimecollectibles.com/products/fanexpo-dallas-surprise-drop-mike-tyson-1-matthew-waite-punch-out-round-2-options",
+                  "status": "Sold-out historical raw foil retail; not completed sale; source advertises /60"
+                },
+                {
+                  "price": 123.04,
+                  "url": "https://www.ebay.com/itm/318230139722",
+                  "status": "Raw asking price for different gameplay cover, excluded as exact comparator; no transaction"
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4471692001",
+                  "cert": "4471692001",
+                  "status": "unresolved",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/351038/tidalwave-comics-fame-mike-tyson-nn",
+                      "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
+                      "accepted": false,
+                      "reason": "ExactWaiteFoilB9.8 zeroallsales;BigTime/Hawkins retaileralias verified"
+                    }
+                  ]
+                }
+              ],
+              "refresh": "Owned front and retailer artwork inspected December1; retailer description checked. eBay alternative checked and excluded."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-01-appraisal-loop-1-CGC-4471692001",
+          "locked": true,
+          "selectedAt": "2026-12-01T15:58:03.586Z"
+        }
       }
     },
     {

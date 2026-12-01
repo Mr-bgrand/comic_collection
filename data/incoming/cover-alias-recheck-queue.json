@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:51:20.997Z",
+  "updatedAt": "2026-12-01T15:58:02.731Z",
   "method": "docs/valuation-cover-research-method.md",
   "items": [
     {
@@ -104,30 +104,6 @@
       ]
     },
     {
-      "copyId": "CGC:4471692001",
-      "title": "Fame: Mike Tyson",
-      "grade": "9.8",
-      "front": "4471692001_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4471692001",
-          "cert": "4471692001",
-          "status": "unresolved",
-          "proposedValue": null,
-          "evidence": [
-            {
-              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/351038/tidalwave-comics-fame-mike-tyson-nn",
-              "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
-              "accepted": false,
-              "reason": "ExactWaiteFoilB9.8 zeroallsales;BigTime/Hawkins retaileralias verified"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "copyId": "CGC:4214394001",
       "title": "Do You Pooh?",
       "grade": "9.9",
@@ -218,40 +194,6 @@
           "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
         }
       ]
-    },
-    {
-      "copyId": "CGC:4273634005",
-      "title": "Darkwing Duck",
-      "grade": "9.8",
-      "front": "4273634005_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "cert": "4273634005",
-          "copyId": "CGC:4273634005",
-          "status": "excluded-photo-confirmed",
-          "value": null,
-          "url": "https://geekedoutcomics.com/products/darkwing-duck-1-casey-parsons-cgc-9-8-exclusive-cover-dynamite-2023",
-          "checkedAt": "2026-11-15",
-          "candidatePrice": 45,
-          "photo": "data/originals/deeper-b-darkwing.jpg",
-          "candidateCert": "4220372010",
-          "finding": "Actual photo label Parsons Virgin Edition Universal9.8; owned is trade Parsons Variant Cover. Generic product title concealed mismatch. Also sold out, no sold transaction confirmed."
-        },
-        {
-          "copyId": "CGC:4273634005",
-          "cert": "4273634005",
-          "status": "no-exact-grade-row",
-          "checkedAt": "2026-11-15",
-          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/306586/dynamite-entertainment-darkwing-duck-1",
-          "value": null,
-          "finding": "Live browser certificate search -> analyze verified Parsons trade Universal 9.8. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
-          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
-        }
-      ],
-      "latestCheckAt": "2026-11-27T16:01:54.273Z",
-      "latestCheckReport": "docs/valuation-2026-11-27-source-rechecks.md"
     },
     {
       "copyId": "CGC:4350046019",

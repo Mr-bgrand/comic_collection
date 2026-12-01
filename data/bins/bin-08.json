@@ -1303,6 +1303,104 @@
         "url": null,
         "status": "not-listed",
         "fetchedAt": "2026-08-22T07:25:17.752Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-01-appraisal-loop-1-CGC-4273634005",
+            "copyId": "CGC:4273634005",
+            "basis": "owner",
+            "value": 35,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://geekedoutcomics.com/products/darkwing-duck-1-casey-parsons-cgc-9-8-exclusive-cover-dynamite-2023",
+              "asOf": null,
+              "retrievedAt": "2026-12-01T15:58:02.731Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Darkwing Duck",
+                "issue": "1",
+                "issueYear": "2023",
+                "publisher": "Dynamite Entertainment",
+                "variant": "Parsons Variant Cover",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $20-$45, not a statistical interval. Owned CGC9.8 Parsons Variant is trade dress with title and credits. Retailer photograph shows same portrait/motorcycle artwork but CGC9.8 Parsons Virgin, cert4220372010. Sold-out listing displays45USD (tax included, amount undisclosed); not a completed transaction or currently available ask. Use35 conservative judgment below45 to allow for edition mismatch and weak historical evidence; this is not a measured trade-to-virgin multiplier. No grade adjustment needed, no tax or shipping added. Low-confidence comparative appraisal, not exact sale. Retrieved December1,2026; underlying retail price date unknown. No verified owned trade print run. Virgin seller claims700 do not establish trade production. No rarity premium. Raw virgin19.99 asking listing285670415264 and two-book Whatnot20 set are different f Full rationale and mismatches in reviewEvidence.",
+            "reviewEvidence": {
+              "url": "https://geekedoutcomics.com/products/darkwing-duck-1-casey-parsons-cgc-9-8-exclusive-cover-dynamite-2023",
+              "reviewedAt": "2026-12-01T15:58:02.731Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $20-$45, not a statistical interval. Owned CGC9.8 Parsons Variant is trade dress with title and credits. Retailer photograph shows same portrait/motorcycle artwork but CGC9.8 Parsons Virgin, cert4220372010. Sold-out listing displays45USD (tax included, amount undisclosed); not a completed transaction or currently available ask. Use35 conservative judgment below45 to allow for edition mismatch and weak historical evidence; this is not a measured trade-to-virgin multiplier. No grade adjustment needed, no tax or shipping added. Low-confidence comparative appraisal, not exact sale. Retrieved December1,2026; underlying retail price date unknown. No verified owned trade print run. Virgin seller claims700 do not establish trade production. No rarity premium. Raw virgin19.99 asking listing285670415264 and two-book Whatnot20 set are different formats; set is excluded, not divided. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 20,
+                "high": 45,
+                "currency": "USD"
+              },
+              "scarcity": "No verified owned trade print run. Virgin seller claims700 do not establish trade production. No rarity premium. Raw virgin19.99 asking listing285670415264 and two-book Whatnot20 set are different formats; set is excluded, not divided.",
+              "comparables": [
+                {
+                  "price": 45,
+                  "url": "https://geekedoutcomics.com/products/darkwing-duck-1-casey-parsons-cgc-9-8-exclusive-cover-dynamite-2023",
+                  "status": "Sold-out historical retail display; CGC9.8 virgin cert4220372010, owned is trade dress; tax included per page"
+                }
+              ],
+              "priorResearch": [
+                {
+                  "cert": "4273634005",
+                  "copyId": "CGC:4273634005",
+                  "status": "excluded-photo-confirmed",
+                  "value": null,
+                  "url": "https://geekedoutcomics.com/products/darkwing-duck-1-casey-parsons-cgc-9-8-exclusive-cover-dynamite-2023",
+                  "checkedAt": "2026-11-15",
+                  "candidatePrice": 45,
+                  "photo": "data/originals/deeper-b-darkwing.jpg",
+                  "candidateCert": "4220372010",
+                  "finding": "Actual photo label Parsons Virgin Edition Universal9.8; owned is trade Parsons Variant Cover. Generic product title concealed mismatch. Also sold out, no sold transaction confirmed."
+                },
+                {
+                  "copyId": "CGC:4273634005",
+                  "cert": "4273634005",
+                  "status": "no-exact-grade-row",
+                  "checkedAt": "2026-11-15",
+                  "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/306586/dynamite-entertainment-darkwing-duck-1",
+                  "value": null,
+                  "finding": "Live browser certificate search -> analyze verified Parsons trade Universal 9.8. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+                  "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+                }
+              ],
+              "refresh": "Owned and retailer slab photographs compared December1. Retail page read through web; JSON endpoint blocked connection verification; browser fallback unavailable with Windows GetCursorPos access denied."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-01-appraisal-loop-1-CGC-4273634005",
+          "locked": true,
+          "selectedAt": "2026-12-01T15:58:04.120Z"
+        }
       }
     },
     {
