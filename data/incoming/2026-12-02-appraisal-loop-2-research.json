@@ -1,0 +1,62 @@
+{
+  "reviewedAt": "2026-12-02T16:01:02.999Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4350046019",
+      "value": 30,
+      "range": [
+        25,
+        100
+      ],
+      "url": "https://www.comictom.com/products/copy-of-the-boys-1-trade-zoe-lacchei-500-printed-sdcc-drop",
+      "reason": "Conservative comparative appraisal using a historical raw retail anchor, not a completed sale or currently available ask. ComicTom101 lists Zoe Lacchei Virgin Foil at29.99USD, sold out. Retailer artwork visually matches owned Starlight with Liberty crown, American flag and The Seven comics. Owned ComicTom101FoilEdition CGC9.9 differs from raw retail condition; no measured9.9 premium available, so rounded30 retains the raw anchor without inventing a grade premium. Low confidence, broad judgment range25-100, not a statistical interval or valuation ceiling. Product text contradicts itself with generic in-stock copy but explicit sold-out controls; classify unavailable. Retrieved December2,2026. Shipping/tax excluded.",
+      "scarcity": "Primary retailer states250 printed. Secondary ComicsPriceGuide labels a related foil350; prefer primary retailer claim250 while noting conflict and no audited count. No scarcity premium. PriceCharting StarlightFoil bucket mixes JohnRoyle with Zoe and is excluded as an aggregate. Indexed individual Zoe raw reports42.02 July12,2024 and45 May27,2024 are stale secondary context, not individually authenticated transactions.",
+      "refresh": "Owned slab/front and original retailer Foil.png artwork visually compared December2. Retailer original page checked. PriceCharting and CPG inspected via search results only.",
+      "comparables": [
+        {
+          "price": 29.99,
+          "url": "https://www.comictom.com/products/copy-of-the-boys-1-trade-zoe-lacchei-500-printed-sdcc-drop",
+          "status": "Sold-out historical raw retail; no cert or sale date. Grade mismatch versus ownedCGC9.9; no automatic premium."
+        }
+      ],
+      "title": "The Boys Special Edition #1 ComicTom101 Foil Edition CGC 9.9",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4350046019",
+          "cert": "4350046019",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/321241/dynamite-entertainment-the-boys-special-edition-1",
+          "value": null,
+          "finding": "Live browser certificate search -> analyze verified ComicTom101 Foil Universal 9.9. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        },
+        {
+          "checkedAt": "2026-11-24T03:05:10.641Z",
+          "status": "Cover reviewed; actionable aliases saved",
+          "details": {
+            "copyIds": [
+              "CGC:4350046019"
+            ],
+            "catalogVariant": "ComicTom101 Foil Edition",
+            "artistLabel": "Zoe Lacchei",
+            "searchAliases": [
+              "The Boys Starlight Zoe Lacchei SDCC 2023 color splash virgin 350"
+            ],
+            "visualFeatures": "Blonde Starlight holding The Seven book against American flag; foil",
+            "sourceUrl": "https://www.ebay.com/itm/168445351462",
+            "verifiedBy": "Owned front scan and slab label inspected November 23; candidate image comparison still pending",
+            "sellerStatedPrintRun": 350,
+            "gradeCaution": "Owned 9.9; raw candidate sold listing $19.99 is not a graded comparable. Johnny Desjardins 2024 foil excluded."
+          }
+        },
+        {
+          "copyId": "CGC:4350046019",
+          "finding": "Sold raw168445351462 now404. Cached127056138291 shows35 versus earlier30; photos resolve invalid itm/0. No current-photo verification; retain as pending related raw lead.",
+          "checkedAt": "2026-11-24T16:03:45.888Z"
+        }
+      ]
+    }
+  ]
+}

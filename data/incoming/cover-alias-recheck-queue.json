@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:58:45.247Z",
+  "updatedAt": "2026-12-02T16:01:02.999Z",
   "method": "docs/valuation-cover-research-method.md",
   "items": [
     {
@@ -144,50 +144,6 @@
           "value": null,
           "finding": "Live browser certificate search -> analyze verified Desjardins Green Crystal Universal 9.8. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
           "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
-        }
-      ]
-    },
-    {
-      "copyId": "CGC:4350046019",
-      "title": "The Boys Special Edition",
-      "grade": "9.9",
-      "front": "4350046019_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4350046019",
-          "cert": "4350046019",
-          "status": "no-exact-grade-row",
-          "checkedAt": "2026-11-15",
-          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/321241/dynamite-entertainment-the-boys-special-edition-1",
-          "value": null,
-          "finding": "Live browser certificate search -> analyze verified ComicTom101 Foil Universal 9.9. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
-          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
-        },
-        {
-          "checkedAt": "2026-11-24T03:05:10.641Z",
-          "status": "Cover reviewed; actionable aliases saved",
-          "details": {
-            "copyIds": [
-              "CGC:4350046019"
-            ],
-            "catalogVariant": "ComicTom101 Foil Edition",
-            "artistLabel": "Zoe Lacchei",
-            "searchAliases": [
-              "The Boys Starlight Zoe Lacchei SDCC 2023 color splash virgin 350"
-            ],
-            "visualFeatures": "Blonde Starlight holding The Seven book against American flag; foil",
-            "sourceUrl": "https://www.ebay.com/itm/168445351462",
-            "verifiedBy": "Owned front scan and slab label inspected November 23; candidate image comparison still pending",
-            "sellerStatedPrintRun": 350,
-            "gradeCaution": "Owned 9.9; raw candidate sold listing $19.99 is not a graded comparable. Johnny Desjardins 2024 foil excluded."
-          }
-        },
-        {
-          "copyId": "CGC:4350046019",
-          "finding": "Sold raw168445351462 now404. Cached127056138291 shows35 versus earlier30; photos resolve invalid itm/0. No current-photo verification; retain as pending related raw lead.",
-          "checkedAt": "2026-11-24T16:03:45.888Z"
         }
       ]
     },
