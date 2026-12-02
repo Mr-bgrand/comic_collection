@@ -1,0 +1,9 @@
+# Comparative appraisal continuation 3 — December 2, 2026
+
+1 missing graded estimates imported and explicitly accepted under the owner's broader appraisal policy. All marked *, included in total, low confidence. Locked values unchanged. Ranges are judgment ranges, not statistical intervals. No automatic rarity, signature or high-grade premium. Source guides and secondary reports are not direct confirmed sales. Saved evidence retains its original retrieval date.
+
+| Copy / item | Estimate | Range | Reason / scarcity / source |
+|---|---:|---:|---|
+| CGC:4350047001 Final Boss #3 SMZ Comics Foil Edition CGC 9.2 | $15* | $10–$40 | Estimated from asking prices; not confirmed sales. Whatnot original page retrieved December2,2026 shows15USD and1 available for Marat Mychaels Air Jordan Homage Virgin. Public listing photo visually matches the owned fighter/fireball Jumpman pose, purple-orange sky and Chicago skyline. Raw versus ownedCGC9.2; listing does not certify foil finish, so finish mismatch/uncertainty retained. Use15 conservative raw-anchor appraisal with no foil or grading premium; low confidence, working range10-40. Listing created August30,2024, still displayed buy option; actual checkout availability untested. Shipping/tax excluded. Shell page retrieval was challenged; web page and public image were accessible, browser fallback unavailable with AccessDenied. No verified print run. Marketing rare/valuable wording not scarcity evidence. No scarcity premium. Wrong2026Image series, other issues and signed variants excluded. [Source](https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MzI5NTU1Njkw) |
+
+Remaining: 9 graded estimates; 6 raw identity/finish gaps. Unassessed raw references remain outside the total. Detailed source records, exclusions and original research preserved in [research](../data/incoming/2026-12-02-appraisal-loop-3-research.json).

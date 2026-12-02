@@ -1,0 +1,60 @@
+{
+  "reviewedAt": "2026-12-02T16:03:09.260Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4350047001",
+      "value": 15,
+      "range": [
+        10,
+        40
+      ],
+      "url": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MzI5NTU1Njkw",
+      "reason": "Estimated from asking prices; not confirmed sales. Whatnot original page retrieved December2,2026 shows15USD and1 available for Marat Mychaels Air Jordan Homage Virgin. Public listing photo visually matches the owned fighter/fireball Jumpman pose, purple-orange sky and Chicago skyline. Raw versus ownedCGC9.2; listing does not certify foil finish, so finish mismatch/uncertainty retained. Use15 conservative raw-anchor appraisal with no foil or grading premium; low confidence, working range10-40. Listing created August30,2024, still displayed buy option; actual checkout availability untested. Shipping/tax excluded. Shell page retrieval was challenged; web page and public image were accessible, browser fallback unavailable with AccessDenied.",
+      "scarcity": "No verified print run. Marketing rare/valuable wording not scarcity evidence. No scarcity premium. Wrong2026Image series, other issues and signed variants excluded.",
+      "refresh": "Owned slab and full listing photograph compared December2; original web listing checked. Listing identifier329555690.",
+      "comparables": [
+        {
+          "price": 15,
+          "url": "https://www.whatnot.com/listing/TGlzdGluZ05vZGU6MzI5NTU1Njkw",
+          "status": "Raw asking price, not completed sale; no cert or sale date. Cover composition matched, finish unspecified; ownedCGC9.2foil."
+        }
+      ],
+      "title": "Final Boss #3 SMZ Comics Foil Edition CGC 9.2",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4350047001",
+          "cert": "4350047001",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/329960/no-publisher-listed-final-boss-3",
+          "value": null,
+          "finding": "Live browser certificate search -> analyze verified SMZ Foil Universal 9.2. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        },
+        {
+          "checkedAt": "2026-11-24T03:05:10.641Z",
+          "status": "Cover reviewed; actionable aliases saved",
+          "details": {
+            "copyIds": [
+              "CGC:4350047001"
+            ],
+            "catalogVariant": "SMZ Comics Foil Edition",
+            "artistLabel": "Marat Mychaels",
+            "searchAliases": [
+              "Final Boss 3 Marat Mychaels SMZ Jumpman Jordan homage foil virgin"
+            ],
+            "visualFeatures": "Jumpman pose with flaming raised fist over Chicago skyline; Marat and Ifan printed signatures",
+            "verifiedBy": "Owned front scan and slab label inspected November 23",
+            "gradeCaution": "Owned Universal 9.2, 2023. Will Toliver listing 187026285636 is another artist; 2026 Image issue and signed issue 5 excluded."
+          }
+        },
+        {
+          "copyId": "CGC:4350047001",
+          "finding": "SMZ Marat Jumpman query no new priced match.",
+          "checkedAt": "2026-11-24T16:03:45.888Z"
+        }
+      ]
+    }
+  ]
+}
