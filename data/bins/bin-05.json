@@ -803,6 +803,96 @@
         "url": null,
         "status": "not-listed",
         "fetchedAt": "2026-08-20T15:15:09.556Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-02-appraisal-loop-1-CGC-4401613001",
+            "copyId": "CGC:4401613001",
+            "basis": "owner",
+            "value": 50,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/itm/820315833074",
+              "asOf": null,
+              "retrievedAt": "2026-12-02T15:58:45.247Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Do You Pooh?",
+                "issue": "1",
+                "issueYear": "2023",
+                "publisher": "Counterpoint",
+                "variant": "Dunk Edition B",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.6",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $25-$75, not a statistical interval. Estimated from asking prices; not confirmed sales. Original eBay listing retrieved December2,2026 displays USD49.99 or Best Offer for raw Kobe dunk homage1/24. Large listing photograph visually matches owned yellow number8 jersey, hoop and crowd composition with no title. Owned CGC9.6 Dunk EditionB is numbered22/24; comparable is ungraded, so numerical grade cannot be matched. Rounded50 comparative appraisal without grading premium; low confidence, judgment range25-75. Seller misspells artist Marathon Michaels; owned label credits Marat Mychaels. Listing delivery dates are current but checkout availability not independently tested. Shipping7.74 excluded. Owned label and front state22/24; seller title claims1/24. Treat as stated numbered edition, not audited production. No scarcity premium. Separate2 Full rationale and mismatches in reviewEvidence.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/itm/820315833074",
+              "reviewedAt": "2026-12-02T15:58:45.247Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $25-$75, not a statistical interval. Estimated from asking prices; not confirmed sales. Original eBay listing retrieved December2,2026 displays USD49.99 or Best Offer for raw Kobe dunk homage1/24. Large listing photograph visually matches owned yellow number8 jersey, hoop and crowd composition with no title. Owned CGC9.6 Dunk EditionB is numbered22/24; comparable is ungraded, so numerical grade cannot be matched. Rounded50 comparative appraisal without grading premium; low confidence, judgment range25-75. Seller misspells artist Marathon Michaels; owned label credits Marat Mychaels. Listing delivery dates are current but checkout availability not independently tested. Shipping7.74 excluded. Owned label and front state22/24; seller title claims1/24. Treat as stated numbered edition, not audited production. No scarcity premium. Separate26.99 AP4 SDCC trade listing276115651305 has title and metal-trade specification; not an exact match or numeric anchor. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 25,
+                "high": 75,
+                "currency": "USD"
+              },
+              "scarcity": "Owned label and front state22/24; seller title claims1/24. Treat as stated numbered edition, not audited production. No scarcity premium. Separate26.99 AP4 SDCC trade listing276115651305 has title and metal-trade specification; not an exact match or numeric anchor.",
+              "comparables": [
+                {
+                  "price": 49.99,
+                  "url": "https://www.ebay.com/itm/820315833074",
+                  "status": "Raw fixed-price ask; no comparable cert, sale date or completed transaction. Same cover composition; ungraded-versus-CGC9.6 mismatch."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4401613001",
+                  "cert": "4401613001",
+                  "status": "unresolved",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/326173/counterpoint-do-you-pooh-1",
+                      "access": "Livebrowser certsearch thenanalyze",
+                      "accepted": false,
+                      "reason": "DunkB9.6zeroallsales;SMZretaileralias"
+                    }
+                  ]
+                }
+              ],
+              "refresh": "Owned front, original listing text and large listing image inspected December2,2026."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-02-appraisal-loop-1-CGC-4401613001",
+          "locked": true,
+          "selectedAt": "2026-12-02T15:58:46.109Z"
+        }
       }
     },
     {

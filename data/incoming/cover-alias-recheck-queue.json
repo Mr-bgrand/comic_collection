@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:58:02.731Z",
+  "updatedAt": "2026-12-02T15:58:45.247Z",
   "method": "docs/valuation-cover-research-method.md",
   "items": [
     {
@@ -80,30 +80,6 @@
       ]
     },
     {
-      "copyId": "CGC:4350046016",
-      "title": "Do You Pooh?",
-      "grade": "9.8",
-      "front": "4350046016_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4350046016",
-          "cert": "4350046016",
-          "status": "unresolved",
-          "proposedValue": null,
-          "evidence": [
-            {
-              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/330886/counterpoint-do-you-pooh-1",
-              "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
-              "accepted": false,
-              "reason": "ExactFadeawayVirginB9.8 zeroallsales;SMZretaileralias confirmed"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "copyId": "CGC:4214394001",
       "title": "Do You Pooh?",
       "grade": "9.9",
@@ -146,30 +122,6 @@
               "access": "Livebrowser certsearch thenanalyze; explicit category compared",
               "accepted": false,
               "reason": "OwnedSignature9.8; analyze defaultsUniversalModern zeroallsales. Wronglabel noSSguide"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "copyId": "CGC:4401613001",
-      "title": "Do You Pooh?",
-      "grade": "9.6",
-      "front": "4401613001_OBV.jpg",
-      "status": "Further exact-match evidence needed",
-      "researchLedger": "data/incoming/2026-11-15-deeper-batch2-research.json",
-      "latestChecks": [
-        {
-          "copyId": "CGC:4401613001",
-          "cert": "4401613001",
-          "status": "unresolved",
-          "proposedValue": null,
-          "evidence": [
-            {
-              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/326173/counterpoint-do-you-pooh-1",
-              "access": "Livebrowser certsearch thenanalyze",
-              "accepted": false,
-              "reason": "DunkB9.6zeroallsales;SMZretaileralias"
             }
           ]
         }

@@ -1,0 +1,78 @@
+{
+  "reviewedAt": "2026-12-02T15:58:45.247Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4401613001",
+      "value": 50,
+      "range": [
+        25,
+        75
+      ],
+      "url": "https://www.ebay.com/itm/820315833074",
+      "reason": "Estimated from asking prices; not confirmed sales. Original eBay listing retrieved December2,2026 displays USD49.99 or Best Offer for raw Kobe dunk homage1/24. Large listing photograph visually matches owned yellow number8 jersey, hoop and crowd composition with no title. Owned CGC9.6 Dunk EditionB is numbered22/24; comparable is ungraded, so numerical grade cannot be matched. Rounded50 comparative appraisal without grading premium; low confidence, judgment range25-75. Seller misspells artist Marathon Michaels; owned label credits Marat Mychaels. Listing delivery dates are current but checkout availability not independently tested. Shipping7.74 excluded.",
+      "scarcity": "Owned label and front state22/24; seller title claims1/24. Treat as stated numbered edition, not audited production. No scarcity premium. Separate26.99 AP4 SDCC trade listing276115651305 has title and metal-trade specification; not an exact match or numeric anchor.",
+      "refresh": "Owned front, original listing text and large listing image inspected December2,2026.",
+      "comparables": [
+        {
+          "price": 49.99,
+          "url": "https://www.ebay.com/itm/820315833074",
+          "status": "Raw fixed-price ask; no comparable cert, sale date or completed transaction. Same cover composition; ungraded-versus-CGC9.6 mismatch."
+        }
+      ],
+      "title": "Do You Pooh? #1 Dunk Edition B CGC 9.6",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4401613001",
+          "cert": "4401613001",
+          "status": "unresolved",
+          "proposedValue": null,
+          "evidence": [
+            {
+              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/326173/counterpoint-do-you-pooh-1",
+              "access": "Livebrowser certsearch thenanalyze",
+              "accepted": false,
+              "reason": "DunkB9.6zeroallsales;SMZretaileralias"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4350046016",
+      "value": 100,
+      "range": [
+        50,
+        150
+      ],
+      "url": "https://www.ebay.com/itm/276528742816",
+      "reason": "Estimated from asking prices; not confirmed sales. Original eBay listing retrieved December2,2026 displays USD150 or Best Offer for CGC9.8 Fadeaway Foil EditionB, cert4321463001, Crystal foil1/8. Large slab photo matches purple number24 jersey fadeaway and crowd composition. Owned CGC9.8 Fadeaway Virgin EditionB has ordinary finish and1/24, so finish and edition differ. Conservative100 appraisal below150 ask allows for those mismatches and absence of sales; this is judgment, not a measured foil discount or universal multiplier. Low confidence, range50-150. No grading or rarity premium. Shipping9.07 excluded. Listing current delivery dates and buy button observed; checkout availability not tested.",
+      "scarcity": "Owned label/front state1/24; comparator slab label/front state1/8 and Crystal foil. These are numbered edition statements, not independent production audits. Do not transplant the8-copy claim to owned24-copy edition. AP7 Singapore-dollar seller index and purple11/100 feedback remain unpriced leads, not numeric anchors.",
+      "refresh": "Owned front and listing slab label/photo visually compared December2,2026. Original fixed-price listing inspected.",
+      "comparables": [
+        {
+          "price": 150,
+          "url": "https://www.ebay.com/itm/276528742816",
+          "status": "CGC9.8 cert4321463001; live fetched fixed-price ask, not sale. Crystal foil1/8 versus owned nonfoil1/24. Sale date not applicable."
+        }
+      ],
+      "title": "Do You Pooh? #1 Fadeaway \"Virgin\" Edition B CGC 9.8",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4350046016",
+          "cert": "4350046016",
+          "status": "unresolved",
+          "proposedValue": null,
+          "evidence": [
+            {
+              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/330886/counterpoint-do-you-pooh-1",
+              "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
+              "accepted": false,
+              "reason": "ExactFadeawayVirginB9.8 zeroallsales;SMZretaileralias confirmed"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

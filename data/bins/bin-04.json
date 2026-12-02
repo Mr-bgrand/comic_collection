@@ -632,6 +632,96 @@
         "url": null,
         "status": "not-listed",
         "fetchedAt": "2026-08-20T02:35:57.623Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-02-appraisal-loop-1-CGC-4350046016",
+            "copyId": "CGC:4350046016",
+            "basis": "owner",
+            "value": 100,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/itm/276528742816",
+              "asOf": null,
+              "retrievedAt": "2026-12-02T15:58:45.247Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Do You Pooh?",
+                "issue": "1",
+                "issueYear": "2023",
+                "publisher": "Counterpoint",
+                "variant": "Fadeaway \"Virgin\" Edition B",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $50-$150, not a statistical interval. Estimated from asking prices; not confirmed sales. Original eBay listing retrieved December2,2026 displays USD150 or Best Offer for CGC9.8 Fadeaway Foil EditionB, cert4321463001, Crystal foil1/8. Large slab photo matches purple number24 jersey fadeaway and crowd composition. Owned CGC9.8 Fadeaway Virgin EditionB has ordinary finish and1/24, so finish and edition differ. Conservative100 appraisal below150 ask allows for those mismatches and absence of sales; this is judgment, not a measured foil discount or universal multiplier. Low confidence, range50-150. No grading or rarity premium. Shipping9.07 excluded. Listing current delivery dates and buy button observed; checkout availability not tested. Owned label/front state1/24; comparator slab label/front state1/8 and Crystal foil. These are numbered  Full rationale and mismatches in reviewEvidence.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/itm/276528742816",
+              "reviewedAt": "2026-12-02T15:58:45.247Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $50-$150, not a statistical interval. Estimated from asking prices; not confirmed sales. Original eBay listing retrieved December2,2026 displays USD150 or Best Offer for CGC9.8 Fadeaway Foil EditionB, cert4321463001, Crystal foil1/8. Large slab photo matches purple number24 jersey fadeaway and crowd composition. Owned CGC9.8 Fadeaway Virgin EditionB has ordinary finish and1/24, so finish and edition differ. Conservative100 appraisal below150 ask allows for those mismatches and absence of sales; this is judgment, not a measured foil discount or universal multiplier. Low confidence, range50-150. No grading or rarity premium. Shipping9.07 excluded. Listing current delivery dates and buy button observed; checkout availability not tested. Owned label/front state1/24; comparator slab label/front state1/8 and Crystal foil. These are numbered edition statements, not independent production audits. Do not transplant the8-copy claim to owned24-copy edition. AP7 Singapore-dollar seller index and purple11/100 feedback remain unpriced leads, not numeric anchors. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 50,
+                "high": 150,
+                "currency": "USD"
+              },
+              "scarcity": "Owned label/front state1/24; comparator slab label/front state1/8 and Crystal foil. These are numbered edition statements, not independent production audits. Do not transplant the8-copy claim to owned24-copy edition. AP7 Singapore-dollar seller index and purple11/100 feedback remain unpriced leads, not numeric anchors.",
+              "comparables": [
+                {
+                  "price": 150,
+                  "url": "https://www.ebay.com/itm/276528742816",
+                  "status": "CGC9.8 cert4321463001; live fetched fixed-price ask, not sale. Crystal foil1/8 versus owned nonfoil1/24. Sale date not applicable."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4350046016",
+                  "cert": "4350046016",
+                  "status": "unresolved",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/330886/counterpoint-do-you-pooh-1",
+                      "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
+                      "accepted": false,
+                      "reason": "ExactFadeawayVirginB9.8 zeroallsales;SMZretaileralias confirmed"
+                    }
+                  ]
+                }
+              ],
+              "refresh": "Owned front and listing slab label/photo visually compared December2,2026. Original fixed-price listing inspected."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-02-appraisal-loop-1-CGC-4350046016",
+          "locked": true,
+          "selectedAt": "2026-12-02T15:58:46.645Z"
+        }
       }
     },
     {
