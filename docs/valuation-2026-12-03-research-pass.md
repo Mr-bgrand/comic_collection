@@ -1,0 +1,25 @@
+# December 3 missing-price follow-up
+
+Nine graded gaps remain (five comics, four cards), plus six raw identity/finish gaps. No estimates accepted in this pass. Existing 541 valued records and 423 provisional raw references remain unchanged. Raw references remain outside the total.
+
+## New actionable leads and exclusions
+
+- **CGC2691440008 Revolution:** alternate artist-title search surfaced an indexed $32 asking price for “Revolution #1, Signed By Marat Mychaels W/ COA, ROM G.I. Joe Transformers-2016” on [eBay's IDW Revolution page](https://www.ebay.com/shop/idw-revolution?_nkw=idw+revolution). Original listing ID and cover photograph were not recovered. This is a lead, not a verified Sharper cover or a completed sale. Prioritize resolving this original next. Collector Life again identifies Ramondelli/Mychaels Cover R but has no cover-specific completed transactions.
+- **TAGG7325430 Wilwolf:** [eBay 227264497330](https://www.ebay.com/itm/227264497330) original-page web snapshot displays $1,499 or Best Offer for TAG10 Ghost Shade 0/0. Snapshot has August delivery dates, so current availability is unverified. Owned Blood Red /5 is a different parallel; no supported conversion from that exceptional 0/0 asking price. Not accepted. [Official TAG description](https://taggrading.com/products/wilwolf-art-card-drop-ltd-ed-serialized) confirms Blood Red /5, but its $50 starting price is a randomized drop, not an exact-parallel sale.
+- **PSA114218230 Maason Smith:** [eBay 256854504504](https://www.ebay.com/itm/256854504504) original-page snapshot displays $40 OBO for raw 2024 Chrome Orange auto /25 RA-MSM; dated April delivery indicates stale availability. It is not Sapphire Red /5 PSA10. [eBay 177272334745](https://www.ebay.com/itm/177272334745), indexed $45 OBO Red Sapphire /5, is non-autograph #267. Neither accepted as an exact comparable. Purple Sapphire /10 Sports Card Investor amounts remain hidden. Do not invent an autograph, grade or rarity multiplier.
+- **CGC4177706002 Desjardins Green Crystal:** owned front re-inspected: Universal9.8, NYCC, printed9/10, green shard-pattern finish and trade title. [eBay364928361049](https://www.ebay.com/itm/364928361049) indexed original explicitly says seller ended July14,2026 because unavailable, $125 OBO; not sold. Earlier $150 snapshot and search-category availability conflict. It is SS Green Lava15/30, not exact. [CobraEagle store](https://www.ebay.nl/str/cobraeagle/Star-Wars-DC-Indie/_i.html?store_cat=24508025015) index names Green Spot Foil3/15 at EUR67.12, but the opened store page does not expose that item. Original/photo still needed. New indexed Spawn Clown LavaFoil $35 result is a current bid, not a fixed ask or completed sale. Image searches yielded unrelated covers and did not validate these candidates.
+- **TAGY6882653 Seth Henigan:** Red Refractor162 indexed $15.50 still occurs in a non-raw table column, without original transaction verification; Red Sapphire162 remains blank. [MAZIDEX](https://mazidex.com/player/seth-henigan) tracks base Sapphire162 but provides no recent value. Different 2025 autograph prices excluded.
+
+## Other queue checks
+
+- **CGC4395549003 KKB420FoilB:** exact/alias searches still expose feedback for metal4/5 eBay405332200109, without price or usable original photo. Other Venom/Infinity Gauntlet and Chewbacca covers excluded.
+- **CGC4203411005 Whatnot Kickstradomis10:** [GoCollect](https://gocollect.com/comic/whatnot-publishing-sampler-1) indexed page still lists one tracked Kickstradomis Foil transaction without price. Mack and SDCC asks are other covers; no grade10 premium inferred.
+- **TAGC5407435 Bo Bones Lunar Gold:** broader name/parallel searches found no new priced comparable. Unrelated Bo Jackson and Jon Jones cards excluded.
+- **CGC4214394001:** local recursive file inventory finds front/reverse plus medium/thumb/wall derivatives, but no new original by this identifier. Previously documented front-image/cert mismatch remains unresolved; do not reuse4350046020's value.
+- **Six raw gaps:** queue and local file availability reviewed only. No new back/indicia files found by the six identifiers; no new market or condition assessment claimed. Kobe12/13/15, Tupac14 and Jordan17 need finish confirmation; SpiderBoy59 needs reverse/indicia identity confirmation.
+
+## Access and next actions
+
+Native browser fallback retried December3: GetCursorPos failed with AccessDenied (0x80070005). eBay Revolution shell request also returned an error page. Original-page web snapshots are distinguished above from indexed leads; neither is represented as live browser verification. No market is declared exhausted. Resolve the Revolution $32 original and Desjardins spot-foil photo first when access permits; obtain the correct4214394001 slab photo and raw reverse/finish details.
+
+No collection data or viewer changes were made, so no PDF/viewer regeneration was required for this research-only record. Shipping and tax are excluded from cited item-price leads; no sale dates or comparable certificates have been invented.

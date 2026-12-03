@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:03:49.913Z",
+  "updatedAt": "2026-12-03T16:01:42.539Z",
   "method": "docs/valuation-cover-research-method.md",
   "items": [
     {
@@ -28,6 +28,11 @@
           "copyId": "CGC:4395549003",
           "finding": "420 foil query no new priced match.",
           "checkedAt": "2026-11-24T16:03:45.888Z"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "latestCheckAt": "2026-11-28T16:01:52.082Z",
@@ -77,6 +82,11 @@
           "copyId": "CGC:4203411005",
           "finding": "Kickstradomis alias search only mixed edition GoCollect results; no new exact price.",
           "checkedAt": "2026-11-24T16:03:45.888Z"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "nextResearch": "See docs/valuation-2026-12-02-research-pass.md for checked sources, mismatches and unverified leads."
@@ -102,6 +112,11 @@
               "reason": "SMZConventionMetalB9.9zeroallsales"
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Local original-file availability reviewed; prior image identity mismatch remains."
         }
       ],
       "nextResearch": "Named front and wall derivative both show cert4350046020 instead of4214394001. Locate correct original before appraisal."
@@ -127,6 +142,11 @@
               "reason": "OwnedSignature9.8; analyze defaultsUniversalModern zeroallsales. Wronglabel noSSguide"
             }
           ]
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "nextResearch": "See docs/valuation-2026-12-02-research-pass.md for checked sources, mismatches and unverified leads."
@@ -148,6 +168,11 @@
           "value": null,
           "finding": "Live browser certificate search -> analyze verified Desjardins Green Crystal Universal 9.8. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
           "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "nextResearch": "See docs/valuation-2026-12-02-research-pass.md for checked sources, mismatches and unverified leads."
@@ -193,6 +218,11 @@
           "finding": "Opened ShimmerRed page: $115 guide but zero sold rows and no visible underlying transactions. Different parallel from owned Red Sapphire. Do not treat as verified sale; keep for comparative research only.",
           "checkedAt": "2026-12-01T05:51:20.997Z",
           "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "latestCheckAt": "2026-12-01T05:51:20.997Z",
@@ -233,6 +263,11 @@
           "url": null,
           "finding": "Search Worlds of Scaries Wilwolf price and Wilwolf BloodRed price did not surface a priced match in returned results. Not exhaustive; spelling/store aliases still to pursue.",
           "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "latestCheckAt": "2026-11-28T16:01:52.082Z",
@@ -273,6 +308,11 @@
           "url": "https://taggrading.com/collections/world-scaries-2025/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
           "finding": "Official search result verifies LunarGold/25, BloodRed/5 and random edition allocation. Product-tier/random-pull price is not a known LunarGold comparable. Further actual exact or related secondary-market evidence needed.",
           "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "latestCheckAt": "2026-11-28T16:01:52.081Z",
@@ -322,6 +362,11 @@
           "finding": "Search-index exact Red/5 checklist still hides amounts as NNN.NN. Base Sapphire RA-MSM search result shows $2.27-$6.50 raw reports; different parallel, not accepted as red PSA10 valuation. Original base transactions/photos remain leads to check.",
           "checkedAt": "2026-12-01T05:51:20.997Z",
           "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
         }
       ],
       "latestCheckAt": "2026-12-01T05:51:20.997Z",
