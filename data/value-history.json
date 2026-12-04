@@ -5412,6 +5412,52 @@
         "limitedHistoryCount": 249,
         "undated": 98
       }
+    },
+    {
+      "observedAt": "2026-12-04T05:12:31.519Z",
+      "source": "build",
+      "categoryVersion": 1,
+      "fingerprint": "b164dff39dc230cf8ae8907e2b9efcfe0496d56af259eaa34254526ecb4de217",
+      "total": 46099.8,
+      "count": 979,
+      "valued": 550,
+      "unvalued": 429,
+      "marketTotal": 35907.14,
+      "comparisonTotal": 2156.45,
+      "ownerTotal": 8036.21,
+      "provisionalTotal": 2773.7,
+      "provisionalCount": 423,
+      "limitedHistoryTotal": 41409.92,
+      "limitedHistoryCount": 477,
+      "undated": 342,
+      "comics": {
+        "total": 20172.4,
+        "count": 697,
+        "valued": 268,
+        "unvalued": 429,
+        "marketTotal": 14902.92,
+        "comparisonTotal": 0,
+        "ownerTotal": 5269.48,
+        "provisionalTotal": 2773.7,
+        "provisionalCount": 423,
+        "limitedHistoryTotal": 16475.4,
+        "limitedHistoryCount": 224,
+        "undated": 240
+      },
+      "cards": {
+        "total": 25927.4,
+        "count": 282,
+        "valued": 282,
+        "unvalued": 0,
+        "marketTotal": 21004.22,
+        "comparisonTotal": 2156.45,
+        "ownerTotal": 2766.73,
+        "provisionalTotal": 0,
+        "provisionalCount": 0,
+        "limitedHistoryTotal": 24934.52,
+        "limitedHistoryCount": 253,
+        "undated": 102
+      }
     }
   ]
 }

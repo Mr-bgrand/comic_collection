@@ -1476,7 +1476,101 @@
         "status": "not-listed",
         "fetchedAt": "2026-08-20T23:28:47.873Z"
       },
-      "imageSource": "owner"
+      "imageSource": "owner",
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-CGC-4214394001",
+            "copyId": "CGC:4214394001",
+            "basis": "owner",
+            "value": 40,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Do You Pooh?",
+                "issue": "1",
+                "issueYear": "2021",
+                "publisher": "Counterpoint",
+                "variant": "SMZ Comics Convention Metal Edition B",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.9",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $20-$100, not a statistical interval. Catalog-conditional appraisal: related Do You Pooh raw Pooh Deep black-and-white metal AP VC3 ask $39.95 rounded to $40, without a9.9 premium. Different cover, issue year and raw grade. Owned photo is misfiled and shows4350046020; value applies to catalog SMZ Convention MetalB only, not that pictured book. Correct photo still required. Catalog9.9 and metal designation used provisionally; no run or rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $20-$100, not a statistical interval. Catalog-conditional appraisal: related Do You Pooh raw Pooh Deep black-and-white metal AP VC3 ask $39.95 rounded to $40, without a9.9 premium. Different cover, issue year and raw grade. Owned photo is misfiled and shows4350046020; value applies to catalog SMZ Convention MetalB only, not that pictured book. Correct photo still required. Catalog9.9 and metal designation used provisionally; no run or rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 20,
+                "high": 100,
+                "currency": "USD"
+              },
+              "scarcity": "Catalog9.9 and metal designation used provisionally; no run or rarity premium.",
+              "comparables": [
+                {
+                  "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4214394001",
+                  "cert": "4214394001",
+                  "status": "unresolved",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/304743/counterpoint-do-you-pooh-1",
+                      "access": "Livebrowser certsearch thenanalyze",
+                      "accepted": false,
+                      "reason": "SMZConventionMetalB9.9zeroallsales"
+                    }
+                  ]
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Local original-file availability reviewed; prior image identity mismatch remains."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-CGC-4214394001",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:39.455Z"
+        }
+      }
     },
     {
       "cert": "4480290001",
@@ -1727,7 +1821,101 @@
         "status": "no-sales",
         "fetchedAt": "2026-08-21T05:06:44.911Z"
       },
-      "imageSource": "owner"
+      "imageSource": "owner",
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-CGC-2691440008",
+            "copyId": "CGC:2691440008",
+            "basis": "owner",
+            "value": 30,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/shop/idw-revolution?_nkw=idw+revolution",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Revolution",
+                "issue": "1",
+                "issueYear": "2016",
+                "publisher": "IDW Publishing",
+                "variant": "Sharper Collectibles Edition",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Signature Series",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$75, not a statistical interval. Indexed raw Revolution1 signed Marat Mychaels with COA ask $32; rounded down to $30. Original listing ID and cover not recovered, so Sharper edition match is unconfirmed. Owned SS9.8 is signed by Mychaels and Shah; no extra signature or slab premium. Sharper print run unverified. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/shop/idw-revolution?_nkw=idw+revolution",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$75, not a statistical interval. Indexed raw Revolution1 signed Marat Mychaels with COA ask $32; rounded down to $30. Original listing ID and cover not recovered, so Sharper edition match is unconfirmed. Owned SS9.8 is signed by Mychaels and Shah; no extra signature or slab premium. Sharper print run unverified. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 15,
+                "high": 75,
+                "currency": "USD"
+              },
+              "scarcity": "Sharper print run unverified.",
+              "comparables": [
+                {
+                  "url": "https://www.ebay.com/shop/idw-revolution?_nkw=idw+revolution",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:2691440008",
+                  "cert": "2691440008",
+                  "status": "unresolved-label-mismatch",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/171289/idw-publishing-revolution-1",
+                      "access": "Livebrowser certsearch thenanalyze; explicit category compared",
+                      "accepted": false,
+                      "reason": "OwnedSignature9.8; analyze defaultsUniversalModern zeroallsales. Wronglabel noSSguide"
+                    }
+                  ]
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-CGC-2691440008",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:39.961Z"
+        }
+      }
     }
   ],
   "updated": "2026-08-21"

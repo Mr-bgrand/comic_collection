@@ -7570,7 +7570,121 @@
       "certUrl": "https://my.taggrading.com/card/Y6882653",
       "gradeDate": "2025-03-18",
       "location": null,
-      "valuation": null,
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-TAG-Y6882653",
+            "copyId": "TAG:Y6882653",
+            "basis": "owner",
+            "value": 15,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.sportscardspro.com/search-products?q=seth+henigan+red+wave+26&type=prices",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "card",
+                "year": "2024",
+                "brand": "BOWMAN UNIVERSITY CHROME SAPPHIRE EDITION",
+                "series": "BOWMAN UNIVERSITY CHROME SAPPHIRE EDITION",
+                "subject": "SETH HENIGAN",
+                "cardNumber": "162",
+                "variety": "RED REFRACTOR",
+                "language": "",
+                "qualifiers": "",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "labelCategory": "",
+                "labelType": "",
+                "signatures": "",
+                "restoration": ""
+              },
+              "grade": "10",
+              "grader": "TAG",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $5-$40, not a statistical interval. Page header now confirms $15.50 is Grade9 guide column for2024 Red Refractor162/5, not raw. Different regular Chrome parallel versus owned Sapphire Red TAG10; original transaction/grader not verified. Rounded down to $15, no grade10 or Sapphire premium. This is a secondary-guide comparative appraisal, not an exact PSA fallback. Red/5 listing notation; no rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.sportscardspro.com/search-products?q=seth+henigan+red+wave+26&type=prices",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $5-$40, not a statistical interval. Page header now confirms $15.50 is Grade9 guide column for2024 Red Refractor162/5, not raw. Different regular Chrome parallel versus owned Sapphire Red TAG10; original transaction/grader not verified. Rounded down to $15, no grade10 or Sapphire premium. This is a secondary-guide comparative appraisal, not an exact PSA fallback. Red/5 listing notation; no rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 5,
+                "high": 40,
+                "currency": "USD"
+              },
+              "scarcity": "Red/5 listing notation; no rarity premium.",
+              "comparables": [
+                {
+                  "url": "https://www.sportscardspro.com/search-products?q=seth+henigan+red+wave+26&type=prices",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "TAG:Y6882653",
+                  "ownedIdentity": {
+                    "cert": "Y6882653",
+                    "subject": "SETH HENIGAN",
+                    "year": "2024",
+                    "brand": "BOWMAN UNIVERSITY CHROME SAPPHIRE EDITION",
+                    "cardNumber": "162",
+                    "variety": "RED REFRACTOR",
+                    "grader": "TAG",
+                    "grade": "10"
+                  },
+                  "priorResearchFile": "data/originals/resume-cards-results.json",
+                  "queries": [
+                    "Seth Henigan 162 Red PSA TAG"
+                  ],
+                  "evidence": [],
+                  "status": "unresolved-after-new-search",
+                  "proposedValue": null,
+                  "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+                },
+                {
+                  "checkedAt": "2026-11-23T16:08:36.654Z",
+                  "url": "https://www.sportscardspro.com/game/football-cards-2024-bowman-chrome-university/seth-henigan-shimmer-red-refractor-162",
+                  "finding": "Shimmer Red162 guide115 has ZERO raw or graded rows; different finish, no transaction support. Do not use as sale. New actionable lead: regular RedRefractor162 indexed grade9 amount15.50 (search-products?q=seth+henigan+black+26); inspect actual row before appraisal. 2025RA-SH autograph73.50 is different year/set/autograph, excluded.",
+                  "status": "comparative-followup-needed"
+                },
+                {
+                  "copyId": "TAG:Y6882653",
+                  "url": "https://www.sportscardspro.com/game/football-cards-2024-bowman-chrome-university/seth-henigan-shimmer-red-refractor-162",
+                  "finding": "Opened ShimmerRed page: $115 guide but zero sold rows and no visible underlying transactions. Different parallel from owned Red Sapphire. Do not treat as verified sale; keep for comparative research only.",
+                  "checkedAt": "2026-12-01T05:51:20.997Z",
+                  "status": "comparative-followup-needed"
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-TAG-Y6882653",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:41.001Z"
+        }
+      },
       "population": {
         "atGrade": 1,
         "total": 1,
@@ -11484,7 +11598,114 @@
       "certUrl": "https://my.taggrading.com/card/G7325430",
       "gradeDate": "2025-12-27",
       "location": null,
-      "valuation": null,
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-TAG-G7325430",
+            "copyId": "TAG:G7325430",
+            "basis": "owner",
+            "value": 50,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://taggrading.com/products/wilwolf-art-card-drop-ltd-ed-serialized",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "card",
+                "year": "2025",
+                "brand": "TAG WORLD SCARIES: LA VS. TOR",
+                "series": "TAG WORLD SCARIES: LA VS. TOR",
+                "subject": "WILWOLF",
+                "cardNumber": "WS2-1",
+                "variety": "BLOOD RED HOLO",
+                "language": "",
+                "qualifiers": "",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "labelCategory": "",
+                "labelType": "",
+                "signatures": "",
+                "restoration": ""
+              },
+              "grade": "10",
+              "grader": "TAG",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $20-$100, not a statistical interval. Official randomized-drop starting retail $50 is a conservative cost-based proxy, not an exact BloodRed10 listing or resale floor. Use $50 with no rarity/grade premium. The $1499 GhostShade0/0 ask is an outlier different parallel and excluded from calculation. Official BloodRed/5; random retail includes other editions and encapsulation options. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://taggrading.com/products/wilwolf-art-card-drop-ltd-ed-serialized",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $20-$100, not a statistical interval. Official randomized-drop starting retail $50 is a conservative cost-based proxy, not an exact BloodRed10 listing or resale floor. Use $50 with no rarity/grade premium. The $1499 GhostShade0/0 ask is an outlier different parallel and excluded from calculation. Official BloodRed/5; random retail includes other editions and encapsulation options. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 20,
+                "high": 100,
+                "currency": "USD"
+              },
+              "scarcity": "Official BloodRed/5; random retail includes other editions and encapsulation options.",
+              "comparables": [
+                {
+                  "url": "https://taggrading.com/products/wilwolf-art-card-drop-ltd-ed-serialized",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "TAG:G7325430",
+                  "ownedIdentity": {
+                    "cert": "G7325430",
+                    "subject": "WILWOLF",
+                    "year": "2025",
+                    "brand": "TAG WORLD SCARIES: LA VS. TOR",
+                    "cardNumber": "WS2-1",
+                    "variety": "BLOOD RED HOLO",
+                    "grader": "TAG",
+                    "grade": "10"
+                  },
+                  "priorResearchFile": "data/originals/resume-cards-results.json",
+                  "queries": [
+                    "Wilwolf blood sale"
+                  ],
+                  "evidence": [],
+                  "status": "unresolved-after-new-search",
+                  "proposedValue": null,
+                  "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+                },
+                {
+                  "checkedAt": "2026-11-23T16:08:36.655Z",
+                  "url": null,
+                  "finding": "Search Worlds of Scaries Wilwolf price and Wilwolf BloodRed price did not surface a priced match in returned results. Not exhaustive; spelling/store aliases still to pursue.",
+                  "status": "comparative-followup-needed"
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-TAG-G7325430",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:41.552Z"
+        }
+      },
       "population": {
         "atGrade": 5,
         "total": 5,
@@ -11665,7 +11886,114 @@
       "certUrl": "https://my.taggrading.com/card/C5407435",
       "gradeDate": "2025-12-30",
       "location": null,
-      "valuation": null,
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-TAG-C5407435",
+            "copyId": "TAG:C5407435",
+            "basis": "owner",
+            "value": 40,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://taggrading.com/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "card",
+                "year": "2025",
+                "brand": "TAG WORLD SCARIES: LA VS. TOR",
+                "series": "TAG WORLD SCARIES: LA VS. TOR",
+                "subject": "BO BONES",
+                "cardNumber": "WS2-2",
+                "variety": "LUNAR GOLD HOLO",
+                "language": "",
+                "qualifiers": "",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "labelCategory": "",
+                "labelType": "",
+                "signatures": "",
+                "restoration": ""
+              },
+              "grade": "9",
+              "grader": "TAG",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$75, not a statistical interval. Official randomized-drop starting retail $50 provides only cost context. Use conservative $40 resale judgment below that anchor for TAG9 LunarGold; not a market-derived20-percent grade adjustment. No exact-parallel sale and no rarity/encapsulation premium. Official LunarGold/25; retail is randomized allocation, not exact variant value. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://taggrading.com/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $15-$75, not a statistical interval. Official randomized-drop starting retail $50 provides only cost context. Use conservative $40 resale judgment below that anchor for TAG9 LunarGold; not a market-derived20-percent grade adjustment. No exact-parallel sale and no rarity/encapsulation premium. Official LunarGold/25; retail is randomized allocation, not exact variant value. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 15,
+                "high": 75,
+                "currency": "USD"
+              },
+              "scarcity": "Official LunarGold/25; retail is randomized allocation, not exact variant value.",
+              "comparables": [
+                {
+                  "url": "https://taggrading.com/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "TAG:C5407435",
+                  "ownedIdentity": {
+                    "cert": "C5407435",
+                    "subject": "BO BONES",
+                    "year": "2025",
+                    "brand": "TAG WORLD SCARIES: LA VS. TOR",
+                    "cardNumber": "WS2-2",
+                    "variety": "LUNAR GOLD HOLO",
+                    "grader": "TAG",
+                    "grade": "9"
+                  },
+                  "priorResearchFile": "data/originals/resume-cards-results.json",
+                  "queries": [
+                    "Bo Bones gold 9"
+                  ],
+                  "evidence": [],
+                  "status": "unresolved-after-new-search",
+                  "proposedValue": null,
+                  "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+                },
+                {
+                  "checkedAt": "2026-11-23T16:08:36.655Z",
+                  "url": "https://taggrading.com/collections/world-scaries-2025/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+                  "finding": "Official search result verifies LunarGold/25, BloodRed/5 and random edition allocation. Product-tier/random-pull price is not a known LunarGold comparable. Further actual exact or related secondary-market evidence needed.",
+                  "status": "comparative-followup-needed"
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-TAG-C5407435",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:42.119Z"
+        }
+      },
       "population": {
         "atGrade": 14,
         "total": 23,

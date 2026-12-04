@@ -930,7 +930,97 @@
         "status": "not-listed",
         "fetchedAt": "2026-08-22T07:24:50.986Z"
       },
-      "imageSource": "owner"
+      "imageSource": "owner",
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-CGC-4177706002",
+            "copyId": "CGC:4177706002",
+            "basis": "owner",
+            "value": 50,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/itm/364928361049",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Do You Pooh?",
+                "issue": "1",
+                "issueYear": "2022",
+                "publisher": "Counterpoint",
+                "variant": "Desjardins Green Crystal Edition",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $25-$100, not a statistical interval. Ended Green Lava15/30 SS9.8 ask $125 (not sold) and secondary raw Desjardins86/120 report $29.99 frame a $50 low-confidence judgment. Owned Universal Green Crystal9/10 differs in finish, signature and edition. No direct visual match to comparator established. Historical asking context, not a live sale. Owned label printed9/10; no short-print multiplier. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/itm/364928361049",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $25-$100, not a statistical interval. Ended Green Lava15/30 SS9.8 ask $125 (not sold) and secondary raw Desjardins86/120 report $29.99 frame a $50 low-confidence judgment. Owned Universal Green Crystal9/10 differs in finish, signature and edition. No direct visual match to comparator established. Historical asking context, not a live sale. Owned label printed9/10; no short-print multiplier. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 25,
+                "high": 100,
+                "currency": "USD"
+              },
+              "scarcity": "Owned label printed9/10; no short-print multiplier.",
+              "comparables": [
+                {
+                  "url": "https://www.ebay.com/itm/364928361049",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4177706002",
+                  "cert": "4177706002",
+                  "status": "no-exact-grade-row",
+                  "checkedAt": "2026-11-15",
+                  "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/290749/counterpoint-do-you-pooh-1",
+                  "value": null,
+                  "finding": "Live browser certificate search -> analyze verified Desjardins Green Crystal Universal 9.8. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+                  "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-CGC-4177706002",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:40.479Z"
+        }
+      }
     },
     {
       "cert": "4177706003",

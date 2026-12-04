@@ -163,6 +163,105 @@
         "url": null,
         "status": "not-listed",
         "fetchedAt": "2026-08-17T04:18:36.989Z"
+      },
+      "valuation": {
+        "observations": [
+          {
+            "id": "2026-12-03-appraisal-loop-1-CGC-4395549003",
+            "copyId": "CGC:4395549003",
+            "basis": "owner",
+            "value": 50,
+            "currency": "USD",
+            "source": {
+              "name": "Owner-authorized comparative appraisal*",
+              "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+              "asOf": null,
+              "retrievedAt": "2026-12-04T05:10:36.350Z"
+            },
+            "match": {
+              "identity": {
+                "kind": "comic",
+                "title": "Killer Kare Bears",
+                "issue": "nn",
+                "issueYear": "2023",
+                "publisher": "Best Comics",
+                "variant": "420 Foil Edition B",
+                "upc": "",
+                "barcode": "",
+                "supplement": "",
+                "coverCode": "",
+                "volume": "",
+                "printing": "",
+                "edition": "",
+                "language": "",
+                "labelCategory": "Universal",
+                "labelType": "",
+                "signatures": "",
+                "restoration": "",
+                "qualifiers": ""
+              },
+              "grade": "9.8",
+              "grader": "CGC",
+              "condition": null,
+              "status": "exact"
+            },
+            "reviewStatus": "accepted",
+            "provisional": true,
+            "provisionalReason": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $25-$100, not a statistical interval. Related KKB raw foil asks around $29.95-$30 and CGC9.8 other-cover asks $200-$259 bracket a conservative $50 judgment. Different artwork, finish and runs; this is not a measured slab premium or an exact420 sale. Owned420FoilB run not established; no rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+            "reviewEvidence": {
+              "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+              "reviewedAt": "2026-12-04T05:10:36.350Z",
+              "reviewedBy": "Owner-authorized broader appraisal policy November 22; explicitly reaffirmed December 3 for all remaining nine",
+              "notes": "Owner-authorized provisional comparative appraisal*, not an exact-grade confirmed sale. Judgment range $25-$100, not a statistical interval. Related KKB raw foil asks around $29.95-$30 and CGC9.8 other-cover asks $200-$259 bracket a conservative $50 judgment. Different artwork, finish and runs; this is not a measured slab premium or an exact420 sale. Owned420FoilB run not established; no rarity premium. Shipping/tax excluded. Target match describes owned copy only.",
+              "targetMatchOnly": true,
+              "comparableMatch": "inexact; see notes",
+              "range": {
+                "low": 25,
+                "high": 100,
+                "currency": "USD"
+              },
+              "scarcity": "Owned420FoilB run not established; no rarity premium.",
+              "comparables": [
+                {
+                  "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+                  "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+                }
+              ],
+              "priorResearch": [
+                {
+                  "copyId": "CGC:4395549003",
+                  "cert": "4395549003",
+                  "status": "unresolved",
+                  "proposedValue": null,
+                  "evidence": [
+                    {
+                      "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/341894/best-comics-killer-kare-bears-nn",
+                      "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
+                      "accepted": false,
+                      "reason": "Exact420FoilB9.8 zeroallsales"
+                    }
+                  ]
+                },
+                {
+                  "copyId": "CGC:4395549003",
+                  "finding": "420 foil query no new priced match.",
+                  "checkedAt": "2026-11-24T16:03:45.888Z"
+                },
+                {
+                  "checkedAt": "2026-12-03T16:01:42.539Z",
+                  "report": "docs/valuation-2026-12-03-research-pass.md",
+                  "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+                }
+              ],
+              "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales."
+            }
+          }
+        ],
+        "selection": {
+          "observationId": "2026-12-03-appraisal-loop-1-CGC-4395549003",
+          "locked": true,
+          "selectedAt": "2026-12-04T05:10:38.413Z"
+        }
       }
     },
     {

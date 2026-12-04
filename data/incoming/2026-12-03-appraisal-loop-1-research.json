@@ -1,0 +1,457 @@
+{
+  "reviewedAt": "2026-12-04T05:10:36.350Z",
+  "policy": "Owner-authorized comparative appraisal; no underlying exact-match assertion. No rarity premium without evidence.",
+  "items": [
+    {
+      "copyId": "CGC:4395549003",
+      "value": 50,
+      "range": [
+        25,
+        100
+      ],
+      "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+      "reason": "Related KKB raw foil asks around $29.95-$30 and CGC9.8 other-cover asks $200-$259 bracket a conservative $50 judgment. Different artwork, finish and runs; this is not a measured slab premium or an exact420 sale.",
+      "scarcity": "Owned420FoilB run not established; no rarity premium.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "Killer Kare Bears #nn 420 Foil Edition B CGC 9.8",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4395549003",
+          "cert": "4395549003",
+          "status": "unresolved",
+          "proposedValue": null,
+          "evidence": [
+            {
+              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/341894/best-comics-killer-kare-bears-nn",
+              "access": "Livebrowser certsearch thenanalyze; Farr8.0 sameeditiontable from9.4cert",
+              "accepted": false,
+              "reason": "Exact420FoilB9.8 zeroallsales"
+            }
+          ]
+        },
+        {
+          "copyId": "CGC:4395549003",
+          "finding": "420 foil query no new priced match.",
+          "checkedAt": "2026-11-24T16:03:45.888Z"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4203411005",
+      "value": 60,
+      "range": [
+        30,
+        120
+      ],
+      "url": "https://gocollect.com/comic/whatnot-publishing-sampler-1",
+      "reason": "Secondary listing feed shows SDCC foil CGC9.8 at $60 and Mack foil CGC9.9 at $100. Use lower $60 anchor for catalog Kickstradomis Red Lava10 with no grade10 premium. Different cover, finish and grade; exact transaction remains unavailable.",
+      "scarcity": "No print run inferred from census.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://gocollect.com/comic/whatnot-publishing-sampler-1",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "Whatnot Publishing Sampler #1 Kickstradomis Red Lava Edition CGC 10",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4203411005",
+          "cert": "4203411005",
+          "status": "unresolved",
+          "proposedValue": null,
+          "evidence": [
+            {
+              "url": "https://comicbookrealm.com/cgc-analyzer/certificate/id/4203411005",
+              "access": "Livebrowserpubliccertform",
+              "accepted": false,
+              "reason": "CBR returns blankcertdetails generic problem warning; not independently substantiated CGCissue. Noestimateavailable."
+            }
+          ]
+        },
+        {
+          "checkedAt": "2026-11-24T03:05:10.641Z",
+          "status": "Cover reviewed; actionable aliases saved",
+          "details": {
+            "copyIds": [
+              "CGC:4203411005"
+            ],
+            "catalogVariant": "Kickstradomis Red Lava Edition",
+            "artistLabel": "Kickstradomis",
+            "searchAliases": [
+              "Whatnot Publishing Sampler Kickstradomis red lava foil Jumpman 2022"
+            ],
+            "visualFeatures": "Red lava foil, black character leaping basketball pose over skyline; Whatnot Publishing logo",
+            "verifiedBy": "Owned front scan and slab label inspected November 23",
+            "gradeCaution": "Owned CGC 10. Ordinary ashcan, Mack foil and retailer thank-you prices are not exact matches."
+          }
+        },
+        {
+          "copyId": "CGC:4203411005",
+          "finding": "Kickstradomis alias search only mixed edition GoCollect results; no new exact price.",
+          "checkedAt": "2026-11-24T16:03:45.888Z"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4214394001",
+      "value": 40,
+      "range": [
+        20,
+        100
+      ],
+      "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+      "reason": "Catalog-conditional appraisal: related Do You Pooh raw Pooh Deep black-and-white metal AP VC3 ask $39.95 rounded to $40, without a9.9 premium. Different cover, issue year and raw grade. Owned photo is misfiled and shows4350046020; value applies to catalog SMZ Convention MetalB only, not that pictured book. Correct photo still required.",
+      "scarcity": "Catalog9.9 and metal designation used provisionally; no run or rarity premium.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://www.ebay.com/str/grumpyoldmarinecomics",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "Do You Pooh? #1 SMZ Comics Convention Metal Edition B CGC 9.9",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4214394001",
+          "cert": "4214394001",
+          "status": "unresolved",
+          "proposedValue": null,
+          "evidence": [
+            {
+              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/304743/counterpoint-do-you-pooh-1",
+              "access": "Livebrowser certsearch thenanalyze",
+              "accepted": false,
+              "reason": "SMZConventionMetalB9.9zeroallsales"
+            }
+          ]
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Local original-file availability reviewed; prior image identity mismatch remains."
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:2691440008",
+      "value": 30,
+      "range": [
+        15,
+        75
+      ],
+      "url": "https://www.ebay.com/shop/idw-revolution?_nkw=idw+revolution",
+      "reason": "Indexed raw Revolution1 signed Marat Mychaels with COA ask $32; rounded down to $30. Original listing ID and cover not recovered, so Sharper edition match is unconfirmed. Owned SS9.8 is signed by Mychaels and Shah; no extra signature or slab premium.",
+      "scarcity": "Sharper print run unverified.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://www.ebay.com/shop/idw-revolution?_nkw=idw+revolution",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "Revolution #1 Sharper Collectibles Edition CGC 9.8",
+      "priorResearch": [
+        {
+          "copyId": "CGC:2691440008",
+          "cert": "2691440008",
+          "status": "unresolved-label-mismatch",
+          "proposedValue": null,
+          "evidence": [
+            {
+              "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/171289/idw-publishing-revolution-1",
+              "access": "Livebrowser certsearch thenanalyze; explicit category compared",
+              "accepted": false,
+              "reason": "OwnedSignature9.8; analyze defaultsUniversalModern zeroallsales. Wronglabel noSSguide"
+            }
+          ]
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "CGC:4177706002",
+      "value": 50,
+      "range": [
+        25,
+        100
+      ],
+      "url": "https://www.ebay.com/itm/364928361049",
+      "reason": "Ended Green Lava15/30 SS9.8 ask $125 (not sold) and secondary raw Desjardins86/120 report $29.99 frame a $50 low-confidence judgment. Owned Universal Green Crystal9/10 differs in finish, signature and edition. No direct visual match to comparator established. Historical asking context, not a live sale.",
+      "scarcity": "Owned label printed9/10; no short-print multiplier.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://www.ebay.com/itm/364928361049",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "Do You Pooh? #1 Desjardins Green Crystal Edition CGC 9.8",
+      "priorResearch": [
+        {
+          "copyId": "CGC:4177706002",
+          "cert": "4177706002",
+          "status": "no-exact-grade-row",
+          "checkedAt": "2026-11-15",
+          "url": "https://comicbookrealm.com/cgc-analyzer/comic/id/290749/counterpoint-do-you-pooh-1",
+          "value": null,
+          "finding": "Live browser certificate search -> analyze verified Desjardins Green Crystal Universal 9.8. Owned grade row has zero reported sales and no estimate. Adjacent grades excluded.",
+          "nextAction": "Seek exact grade actual slab transaction or active listing; no raw or adjacent grade substitution."
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "TAG:Y6882653",
+      "value": 15,
+      "range": [
+        5,
+        40
+      ],
+      "url": "https://www.sportscardspro.com/search-products?q=seth+henigan+red+wave+26&type=prices",
+      "reason": "Page header now confirms $15.50 is Grade9 guide column for2024 Red Refractor162/5, not raw. Different regular Chrome parallel versus owned Sapphire Red TAG10; original transaction/grader not verified. Rounded down to $15, no grade10 or Sapphire premium. This is a secondary-guide comparative appraisal, not an exact PSA fallback.",
+      "scarcity": "Red/5 listing notation; no rarity premium.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://www.sportscardspro.com/search-products?q=seth+henigan+red+wave+26&type=prices",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "SETH HENIGAN RED REFRACTOR TAG 10",
+      "priorResearch": [
+        {
+          "copyId": "TAG:Y6882653",
+          "ownedIdentity": {
+            "cert": "Y6882653",
+            "subject": "SETH HENIGAN",
+            "year": "2024",
+            "brand": "BOWMAN UNIVERSITY CHROME SAPPHIRE EDITION",
+            "cardNumber": "162",
+            "variety": "RED REFRACTOR",
+            "grader": "TAG",
+            "grade": "10"
+          },
+          "priorResearchFile": "data/originals/resume-cards-results.json",
+          "queries": [
+            "Seth Henigan 162 Red PSA TAG"
+          ],
+          "evidence": [],
+          "status": "unresolved-after-new-search",
+          "proposedValue": null,
+          "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+        },
+        {
+          "checkedAt": "2026-11-23T16:08:36.654Z",
+          "url": "https://www.sportscardspro.com/game/football-cards-2024-bowman-chrome-university/seth-henigan-shimmer-red-refractor-162",
+          "finding": "Shimmer Red162 guide115 has ZERO raw or graded rows; different finish, no transaction support. Do not use as sale. New actionable lead: regular RedRefractor162 indexed grade9 amount15.50 (search-products?q=seth+henigan+black+26); inspect actual row before appraisal. 2025RA-SH autograph73.50 is different year/set/autograph, excluded.",
+          "status": "comparative-followup-needed"
+        },
+        {
+          "copyId": "TAG:Y6882653",
+          "url": "https://www.sportscardspro.com/game/football-cards-2024-bowman-chrome-university/seth-henigan-shimmer-red-refractor-162",
+          "finding": "Opened ShimmerRed page: $115 guide but zero sold rows and no visible underlying transactions. Different parallel from owned Red Sapphire. Do not treat as verified sale; keep for comparative research only.",
+          "checkedAt": "2026-12-01T05:51:20.997Z",
+          "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "TAG:G7325430",
+      "value": 50,
+      "range": [
+        20,
+        100
+      ],
+      "url": "https://taggrading.com/products/wilwolf-art-card-drop-ltd-ed-serialized",
+      "reason": "Official randomized-drop starting retail $50 is a conservative cost-based proxy, not an exact BloodRed10 listing or resale floor. Use $50 with no rarity/grade premium. The $1499 GhostShade0/0 ask is an outlier different parallel and excluded from calculation.",
+      "scarcity": "Official BloodRed/5; random retail includes other editions and encapsulation options.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://taggrading.com/products/wilwolf-art-card-drop-ltd-ed-serialized",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "WILWOLF BLOOD RED HOLO TAG 10",
+      "priorResearch": [
+        {
+          "copyId": "TAG:G7325430",
+          "ownedIdentity": {
+            "cert": "G7325430",
+            "subject": "WILWOLF",
+            "year": "2025",
+            "brand": "TAG WORLD SCARIES: LA VS. TOR",
+            "cardNumber": "WS2-1",
+            "variety": "BLOOD RED HOLO",
+            "grader": "TAG",
+            "grade": "10"
+          },
+          "priorResearchFile": "data/originals/resume-cards-results.json",
+          "queries": [
+            "Wilwolf blood sale"
+          ],
+          "evidence": [],
+          "status": "unresolved-after-new-search",
+          "proposedValue": null,
+          "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+        },
+        {
+          "checkedAt": "2026-11-23T16:08:36.655Z",
+          "url": null,
+          "finding": "Search Worlds of Scaries Wilwolf price and Wilwolf BloodRed price did not surface a priced match in returned results. Not exhaustive; spelling/store aliases still to pursue.",
+          "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "TAG:C5407435",
+      "value": 40,
+      "range": [
+        15,
+        75
+      ],
+      "url": "https://taggrading.com/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+      "reason": "Official randomized-drop starting retail $50 provides only cost context. Use conservative $40 resale judgment below that anchor for TAG9 LunarGold; not a market-derived20-percent grade adjustment. No exact-parallel sale and no rarity/encapsulation premium.",
+      "scarcity": "Official LunarGold/25; retail is randomized allocation, not exact variant value.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://taggrading.com/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "BO BONES LUNAR GOLD HOLO TAG 9",
+      "priorResearch": [
+        {
+          "copyId": "TAG:C5407435",
+          "ownedIdentity": {
+            "cert": "C5407435",
+            "subject": "BO BONES",
+            "year": "2025",
+            "brand": "TAG WORLD SCARIES: LA VS. TOR",
+            "cardNumber": "WS2-2",
+            "variety": "LUNAR GOLD HOLO",
+            "grader": "TAG",
+            "grade": "9"
+          },
+          "priorResearchFile": "data/originals/resume-cards-results.json",
+          "queries": [
+            "Bo Bones gold 9"
+          ],
+          "evidence": [],
+          "status": "unresolved-after-new-search",
+          "proposedValue": null,
+          "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+        },
+        {
+          "checkedAt": "2026-11-23T16:08:36.655Z",
+          "url": "https://taggrading.com/collections/world-scaries-2025/products/bo-bones-art-card-drop-ltd-ed-serialized-copy",
+          "finding": "Official search result verifies LunarGold/25, BloodRed/5 and random edition allocation. Product-tier/random-pull price is not a known LunarGold comparable. Further actual exact or related secondary-market evidence needed.",
+          "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    },
+    {
+      "copyId": "PSA:114218230",
+      "value": 40,
+      "range": [
+        20,
+        100
+      ],
+      "url": "https://www.ebay.com/itm/256854504504",
+      "reason": "Stale original-page raw Chrome OrangeRA-MSM/25 ask $40 and indexed raw nonauto SapphireRed267/5 ask $45 support $40 conservative judgment for owned SapphireRedRA-MSM/5 PSA10. Neither exact: parallel/set, autograph on second anchor, and grade differ. No PSA10, autograph or scarcity premium added.",
+      "scarcity": "Owned4/5; no print-run multiplier.",
+      "refresh": "December 3, 2026: web search/page snapshots inspected; current availability not independently browser-verified. Owner explicitly requests conservative appraisals for all remaining nine. Asking prices are not confirmed sales.",
+      "comparables": [
+        {
+          "url": "https://www.ebay.com/itm/256854504504",
+          "status": "Inexact reference; see rationale. Asking/retail/guide evidence, not confirmed exact sale."
+        }
+      ],
+      "title": "MAASON SMITH ROOKIE AUTOGRAPH-RED PSA 10",
+      "priorResearch": [
+        {
+          "copyId": "PSA:114218230",
+          "ownedIdentity": {
+            "cert": "114218230",
+            "subject": "MAASON SMITH",
+            "year": "2024",
+            "brand": "TOPPS CHROME SAPPHIRE ROOKIE AUTOGRAPHS",
+            "cardNumber": "RAMSM",
+            "variety": "ROOKIE AUTOGRAPH-RED",
+            "grader": "PSA",
+            "grade": "10"
+          },
+          "priorResearchFile": "data/originals/resume-cards-results.json",
+          "queries": [
+            "Maason Smith RA-MSM red graded"
+          ],
+          "evidence": [
+            {
+              "url": "https://www.sportscardinvestor.com/cards/maason-smith-football/2024-topps-chrome-sapphire-edition-rookie-autographs-red-ra-msm",
+              "observedAt": "2026-11-15",
+              "access": "search-index inspected",
+              "accepted": false,
+              "reason": "Exact checklist entry, no concrete sale or price."
+            }
+          ],
+          "status": "unresolved-after-new-search",
+          "proposedValue": null,
+          "reason": "New indexed search found no exact identity/grader/numeric-grade priced transaction or offer. Prior owned photo review and exclusions remain applicable; no raw or other-grade substitution."
+        },
+        {
+          "copyId": "PSA:114218230",
+          "url": "https://www.sportscardinvestor.com/cards/maason-smith-football/2024-topps-chrome-sapphire-edition-rookie-autographs-red-ra-msm",
+          "finding": "Search-index exact Red/5 checklist still hides amounts as NNN.NN. Base Sapphire RA-MSM search result shows $2.27-$6.50 raw reports; different parallel, not accepted as red PSA10 valuation. Original base transactions/photos remain leads to check.",
+          "checkedAt": "2026-12-01T05:51:20.997Z",
+          "status": "comparative-followup-needed"
+        },
+        {
+          "checkedAt": "2026-12-03T16:01:42.539Z",
+          "report": "docs/valuation-2026-12-03-research-pass.md",
+          "finding": "Search follow-up recorded with indexed versus original-page evidence and exclusions; no estimate accepted."
+        }
+      ]
+    }
+  ]
+}
