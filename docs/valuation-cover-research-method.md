@@ -1,5 +1,9 @@
 # Cover-first valuation research
 
+## Current raw-value policy — December 6, 2026
+
+The owner now authorizes existing raw estimates in the rough collection total despite unassessed condition. The [423-copy acceptance batch](valuation-2026-12-06-raw-rough-estimates.md) adds $2,773.70, all starred. Use explicitly accepted provisional owner observations with `unassessedRawEstimate: true`; preserve original references and condition uncertainty. This supersedes the older raw-exclusion instructions below. Do not invent condition, identity or a value for the six unresolved books.
+
 A failed catalog-name search is not evidence that no comparable exists. The November15 text-only pass missed w0rldtr331 No Masss third printing because sellers use Oshred Virgin Third Print SDCC2023 LE250. Earlier unresolved entries require this deeper review.
 
 1. Inspect the owned front/back and slab label. Record artist credit, artwork composition, homage, printing, finish, signature/label category and any barcode or edition statement. Do not infer raw condition.

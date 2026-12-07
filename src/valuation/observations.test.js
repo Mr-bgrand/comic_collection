@@ -23,9 +23,19 @@ test('wrong editions and grades can be reviewed but cannot be selected',()=>{
  const r=core.addObservation(comic,evidence(comic,{match}),{now});assert.throws(()=>core.acceptObservation(r,'obs-1',{now}),/match/i);
  }
 });
-test('raw references stay provisional and unconditioned raw never enters totals',()=>{
+test('unaccepted raw references remain outside totals',()=>{
  const raw={id:'raw:001',cert:null,title:'Venom',issue:'1',grading:{status:'raw'},fmv:{value:500}};
  const r=core.addObservation(raw,evidence(raw,{basis:'raw-reference'}),{now});assert.throws(()=>core.acceptObservation(r,'obs-1',{now}),/provisional|condition/i);assert.equal(effectiveValue(r),null);
+});
+test('owner can explicitly accept starred rough raw estimates without inventing condition',()=>{
+ const raw={id:'raw:rough',title:'Venom',issue:'1',grading:{status:'raw'},condition:null};
+ const o=evidence(raw,{basis:'owner',provisional:true,provisionalReason:'Rough estimate; condition unassessed, not a sale price.',unassessedRawEstimate:true});
+ const pending=core.addObservation(raw,o,{now});assert.equal(effectiveValue(pending),null);
+ assert.throws(()=>core.acceptObservation(pending,o.id,{now,automatic:true}),/explicit/i);
+ const accepted=core.acceptObservation(pending,o.id,{now});assert.equal(effectiveValue(accepted),100);assert.equal(accepted.condition,null);assert.equal(core.assessedCondition(accepted),false);
+ assert.equal(core.selectedObservation({...accepted,title:'Wrong issue'}),null);
+ const unflagged=structuredClone(accepted);delete unflagged.valuation.observations[0].unassessedRawEstimate;assert.equal(effectiveValue(unflagged),null);
+ for(const patch of [{basis:'guide'},{basis:'raw-reference'},{provisional:false},{unassessedRawEstimate:'yes'}])assert.throws(()=>core.addObservation(raw,{...o,...patch},{now}),/raw|provisional/i);
 });
 test('undated source is retained separately from retrieval date',()=>{
  const o=evidence(comic,{source:{...evidence().source,asOf:null}});const r=core.addObservation(comic,o,{now});assert.equal(r.valuation.observations[0].source.asOf,null);assert.equal(core.acceptObservation(r,o.id,{now}).valuation.selection.observationId,o.id);

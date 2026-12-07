@@ -2,6 +2,8 @@
 const bases=new Set(['guide','sold-comps','psa-comparison','owner','raw-reference']);
 const soldEvidence = o => o.basis==='sold-comps'||o.evidenceKind==='sold-comps';
 export const isRaw = r => r?.grading?.status === 'raw';
+// Explicit owner appraisal opt-in; never turns a reference or unknown condition into a grade.
+const roughRawEstimate = (r,o) => isRaw(r)&&o?.basis==='owner'&&o.provisional===true&&o.unassessedRawEstimate===true;
 export function assessedCondition(r) { const c=r?.condition;return typeof c==='string'?!!c.trim()&&!/^(unknown|unassessed|ungraded)$/i.test(c.trim()):!!c&&typeof c==='object'&&['grade','label','description'].some(k=>typeof c[k]==='string'&&c[k].trim()&&!/^(unknown|unassessed|ungraded)$/i.test(c[k].trim())); }
 const canonical = value => Array.isArray(value)?value.map(canonical):value&&typeof value==='object'?Object.fromEntries(Object.keys(value).sort().map(k=>[k,canonical(value[k])])):value;
 export function copyId(r) { if(typeof r?.id==='string'&&r.id.trim()) return r.id; if(r?.cert) return `${r.provider||r.grader||'CGC'}:${r.cert}`; throw new Error('Missing stable copy ID'); }
@@ -38,6 +40,7 @@ export function validateObservation(r,o,{now=new Date().toISOString()}={}) {
  if(soldEvidence(o)&&(!Number.isInteger(o.saleCount)||o.saleCount<1))throw new Error('Sold evidence requires sale count');
  if(!soldEvidence(o)&&Object.hasOwn(o,'saleCount'))throw new Error('Guide has no observed sale count');
  if(o.provisional!==undefined&&typeof o.provisional!=='boolean')throw new Error('Provisional must be a boolean');
+ if(o.unassessedRawEstimate!==undefined&&(typeof o.unassessedRawEstimate!=='boolean'||o.unassessedRawEstimate&&!roughRawEstimate(r,o)))throw new Error('Unassessed raw estimate requires provisional owner evidence');
  if(o.provisional===true&&(typeof o.provisionalReason!=='string'||!o.provisionalReason.trim()||o.provisionalReason.length>1000))throw new Error('Provisional estimate reason required');
  return structuredClone(o);
 }
@@ -50,7 +53,7 @@ export function addObservation(r,o,options={}) {
 export function acceptObservation(r,id,{now=new Date().toISOString(),locked=true,automatic=false}={}) {
  if(automatic&&r.valuation?.selection?.locked)throw new Error('Selection is owner locked');
  const o=r.valuation?.observations?.find(x=>x.id===id);validateObservation(r,o,{now});
- if(o.basis==='raw-reference'||isRaw(r)&&!assessedCondition(r))throw new Error('Raw reference is provisional; condition required');
+ if(o.basis==='raw-reference'||isRaw(r)&&!assessedCondition(r)&&!roughRawEstimate(r,o))throw new Error('Raw reference is provisional; condition required unless explicitly authorized as a rough owner estimate');
  if(!exactMatch(r,o))throw new Error('Identity, grade, grader or condition mismatch');
  if(soldEvidence(o)&&o.saleCount<3&&o.provisional!==true)throw new Error('Insufficient sold evidence; explicitly mark provisional after review');
  if(automatic&&o.provisional===true)throw new Error('Provisional evidence requires explicit acceptance');
@@ -59,6 +62,6 @@ export function acceptObservation(r,id,{now=new Date().toISOString(),locked=true
 /** Invalid/stale identities never become effective merely because JSON says accepted. */
 export function selectedObservation(r) {
  const o=r?.valuation?.observations?.find(x=>x.id===r.valuation?.selection?.observationId);
- if(!o||o.reviewStatus!=='accepted'||o.basis==='raw-reference'||isRaw(r)&&!assessedCondition(r))return null;
+ if(!o||o.reviewStatus!=='accepted'||o.basis==='raw-reference'||isRaw(r)&&!assessedCondition(r)&&!roughRawEstimate(r,o))return null;
  try{validateObservation(r,o);if(!exactMatch(r,o)||soldEvidence(o)&&o.saleCount<3&&o.provisional!==true)return null;return o;}catch{return null;}
 }
