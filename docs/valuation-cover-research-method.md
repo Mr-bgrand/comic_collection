@@ -1,3 +1,7 @@
+# Current condition update — December 6, 2026
+
+All 429 raw comics are Mint according to the owner. Record as Mint — owner reported; do not infer a certified numerical grade. The 423 accepted starred rough estimates retain their amounts. Earlier unassessed-condition descriptions below are historical. See valuation-2026-12-06-owner-mint.md.
+
 # Cover-first valuation research
 
 ## Current raw-value policy — December 6, 2026
